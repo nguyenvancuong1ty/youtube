@@ -1,0 +1,3 @@
+query_id,market_id,viewer_territory,query_text,active,notes
+Q001,M01,EXAMPLE_REPLACE_ME,replace with a native-language discovery query,FALSE,Use one row per native-language query; do not run examples
+

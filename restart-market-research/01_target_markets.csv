@@ -1,0 +1,12 @@
+market_id,market_name,region_code,language_code,language_name,active,notes
+M01,United States,US,en,English,TRUE,Discovery market
+M02,Mexico,MX,es,Spanish,TRUE,Discovery market
+M03,Brazil,BR,pt,Portuguese,TRUE,Discovery market
+M04,Japan,JP,ja,Japanese,TRUE,Discovery market
+M05,Germany,DE,de,German,TRUE,Discovery market
+M06,South Korea,KR,ko,Korean,TRUE,Discovery market
+M07,Italy,IT,it,Italian,TRUE,Discovery market
+M08,France,FR,fr,French,TRUE,Discovery market
+M09,Turkey,TR,tr,Turkish,TRUE,Discovery market
+M10,Indonesia,ID,id,Indonesian,TRUE,Discovery market
+

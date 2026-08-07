@@ -1,0 +1,11 @@
+asset_id,filename,role,scenes,source,status
+tower_frame,assets/tower_frame_chroma_source.png,unfinished iron skyscraper frame,"S01,S10",Flux,generate
+coal_pile,assets/coal_pile_chroma_source.png,foreground material tokens,"S02,S03",Flux,generate
+steel_ingot,assets/steel_ingot_chroma_source.png,one-ton steel value token,S02,Flux,generate
+bridge_truss,assets/bridge_truss_chroma_source.png,bridge construction token,S09,Flux,generate
+factory_stack,assets/factory_stack_chroma_source.png,industrial-world transition token,S10,Flux,generate
+workers,assets/workers_layer.png,labour foreground,"S02,S03,S09,S10",existing,reuse
+converter,assets/converter_layer.png,Bessemer foreground,"S04,S05,S10",existing,reuse
+air_columns,ffmpeg drawbox,air blast explanation,"S06,S07",vector,render
+heat_particles,ffmpeg drawbox,oxygen and impurity action,S07,vector,render
+rails_frame,ffmpeg drawbox,rail and building payoff,"S09,S10",vector,render

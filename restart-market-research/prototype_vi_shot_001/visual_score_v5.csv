@@ -1,0 +1,31 @@
+event_id,start,end,voice_trigger,visual_action,layer_type
+01,0.00,0.70,"Trước khi",time_scrub_back,graphic
+02,0.45,1.45,"thép trở nên rẻ",price_tag_appears,graphic
+03,1.25,2.30,"nhà chọc trời",first_height_bar_grows,graphic
+04,1.85,2.80,"giấc mơ",second_height_bar_stops_mid_build,graphic
+05,2.80,3.65,"mỗi tấn",one_ton_counter_lands,graphic
+06,3.45,4.20,"rất nhiều thời gian",slow_timeline_extends,graphic
+07,4.05,4.85,"than đá",coal_tokens_pop,graphic
+08,4.70,5.55,"công sức",labor_marker_lands,graphic
+09,5.60,6.45,"mỗi tấn thép",one_ton_counter_lands_again,graphic
+10,6.25,7.40,"thời gian",slow_timeline_extends,graphic
+11,7.20,8.10,"than đá",coal_tokens_pop,graphic
+12,8.00,9.10,"công sức",labor_marker_lands,graphic
+13,9.00,11.10,"quy trình cũ",slow_workflow_holds,edit
+14,11.20,12.20,"lò Bessemer",converter_title_reveals,graphic
+15,12.00,14.90,"xuất hiện",converter_foreground_moves,foreground
+16,15.00,15.90,"đổ sắt nóng chảy",molten_label_tracks_pour,graphic
+17,15.70,16.60,"chiếc bình",vessel_outline_highlights,graphic
+18,16.40,17.30,"không khí",air_line_1_rises,graphic
+19,17.10,18.00,"từ đáy",air_line_2_rises,graphic
+20,17.90,18.80,"Oxy",air_line_3_rises,graphic
+21,18.60,19.45,"đốt",first_heat_particle_flies,graphic
+22,19.20,20.10,"tạp chất",impurity_particle_exits,graphic
+23,19.80,20.80,"nhiệt độ tăng",heat_meter_fills,graphic
+24,20.80,21.70,"hàng giờ",hours_label_arrives,graphic
+25,21.45,22.35,"rút xuống",clock_hand_sweeps,graphic
+26,22.15,23.25,"vài phút",minutes_label_replaces_hours,graphic
+27,23.00,24.10,"đường ray",rail_label_locks,graphic
+28,23.80,25.00,"cầu lớn",bridge_label_locks,graphic
+29,24.70,26.20,"khung tòa nhà",structural_grid_draws,graphic
+30,26.00,30.24,"thành phố bắt đầu vươn lên",skyline_bars_complete,graphic

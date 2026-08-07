@@ -1,0 +1,93 @@
+Nếu bạn đứng giữa một thành phố hiện đại và xóa đi mọi thứ làm bằng thép, thành phố đó gần như sẽ sụp đổ trước mắt bạn.
+
+Khung nhà cao tầng biến mất. Cầu mất dầm chịu lực. Đường ray bị bóc khỏi mặt đất. Cần cẩu, ô tô, tàu biển và hàng triệu cây số đường ống cũng lần lượt biến mất.
+
+Nhưng điều kỳ lạ là trong phần lớn lịch sử loài người, thép từng hiếm và đắt đến mức không ai có thể dùng nó để xây cả một thành phố. Người ta biết thép cứng hơn sắt. Người ta cũng biết nó chịu va đập tốt hơn gang. Vấn đề là mỗi mẻ chỉ làm được một lượng nhỏ, mất nhiều giờ, đốt rất nhiều nhiên liệu và phụ thuộc gần như hoàn toàn vào kinh nghiệm của người thợ.
+
+Rồi vào năm 1856, một nhà phát minh người Anh đưa ra một ý tưởng nghe như cố tình phá hỏng mọi thứ: đổ gang nóng chảy vào một chiếc bình khổng lồ, sau đó thổi không khí lạnh xuyên thẳng từ đáy lên.
+
+Không khí lẽ ra phải làm kim loại nguội đi. Nhưng chiếc bình ấy lại bùng sáng dữ dội như một ngọn núi lửa nhân tạo. Chỉ trong vài chục phút, thứ gang giòn bên trong bắt đầu biến thành thép.
+
+Tên của nhà phát minh đó là Henry Bessemer. Và chiếc bình hình quả lê của ông đã giúp tạo ra đường sắt xuyên lục địa, những cây cầu vượt biển và bộ xương của thành phố hiện đại.
+
+Nhưng đây không phải câu chuyện về một phát minh thành công ngay từ lần đầu. Trái lại, Bessemer từng bán giấy phép cho các nhà máy, để rồi nhìn họ sản xuất ra những mẻ kim loại tệ đến mức gần như không thể sử dụng. Phát minh làm thay đổi thế giới từng đứng rất gần thất bại chỉ vì một nguyên tố nhỏ ẩn trong quặng sắt.
+
+Muốn hiểu chuyện gì đã xảy ra, trước hết phải phân biệt ba vật liệu thường bị gọi chung là sắt.
+
+Sắt gần như tinh khiết khá mềm. Thêm một lượng carbon thích hợp, ta có thép: cứng, bền và vẫn có thể tạo hình. Nhưng nếu carbon quá nhiều, ta có gang. Gang dễ đúc thành hình, nhưng lại giòn. Nó chịu nén tốt, nhưng có thể nứt khi bị kéo, uốn hoặc va đập mạnh.
+
+Đó là một nghịch lý của thế kỷ mười chín. Lò cao có thể sản xuất gang với số lượng lớn, nhưng thứ mà đường ray, đại bác và máy móc thật sự cần lại là thép. Muốn biến gang thành thép, người ta phải lấy bớt carbon cùng nhiều tạp chất khác ra khỏi khối kim loại nóng chảy.
+
+Trước Bessemer, công đoạn này chậm và tốn sức. Người thợ phải nung, khuấy và xử lý kim loại theo từng mẻ tương đối nhỏ. Chất lượng thay đổi theo nhiên liệu, quặng và tay nghề. Nếu muốn làm hàng nghìn kilomet đường ray, tốc độ ấy đơn giản là không đủ.
+
+Bessemer bước vào bài toán này không phải vì ông mơ về nhà chọc trời. Trong thời kỳ chiến tranh Krym, ông quan tâm đến những khẩu pháo có thể chịu được áp lực lớn hơn. Gang quá giòn. Thép phù hợp hơn, nhưng lại quá đắt để sản xuất hàng loạt.
+
+Vậy ông làm gì? Ông thử thổi không khí vào gang nóng chảy.
+
+Hãy hình dung chiếc lò Bessemer như một chiếc ấm thép khổng lồ có thể nghiêng qua hai bên. Lớp vỏ ngoài bằng thép, bên trong được lót vật liệu chịu lửa. Ở đáy là hàng loạt lỗ nhỏ gọi là tuy-e. Không khí nén được ép qua những lỗ này rồi xuyên lên toàn bộ bể kim loại nóng chảy.
+
+Khoảnh khắc luồng khí bắt đầu đi vào, cả chiếc lò biến thành một buồng phản ứng hóa học khổng lồ.
+
+Oxy trong không khí gặp silicon, mangan và carbon có trong gang. Các nguyên tố này bị oxy hóa. Carbon tạo thành khí carbon monoxide và carbon dioxide rồi thoát ra. Những tạp chất khác biến thành oxit và đi vào lớp xỉ nổi phía trên.
+
+Nhưng đây mới là điều phản trực giác nhất: các phản ứng oxy hóa đó giải phóng nhiệt.
+
+Nghĩa là luồng không khí lạnh không dập tắt bể kim loại. Nó khiến chính các tạp chất bên trong trở thành nhiên liệu. Lò không cần tiếp tục đốt một lượng nhiên liệu khổng lồ từ bên ngoài để duy trì kim loại ở trạng thái lỏng. Khối gang đang tự đốt bỏ những thành phần không mong muốn của chính nó.
+
+Ở miệng lò, ngọn lửa thay đổi liên tục. Ban đầu là tia lửa và khói. Sau đó, khi carbon bị đốt mạnh, một luồng lửa dài phóng khỏi miệng bình. Người vận hành quan sát màu sắc, hình dạng và độ sáng của ngọn lửa để đoán phản ứng đang ở giai đoạn nào.
+
+Khi carbon gần cạn, ngọn lửa đột ngột yếu xuống. Đó là tín hiệu phải dừng luồng khí. Chậm một chút, carbon có thể bị loại bỏ quá mức. Dừng quá sớm, kim loại vẫn còn quá nhiều carbon và tiếp tục giòn.
+
+Một mẻ thép khi ấy không được điều khiển bằng màn hình hay cảm biến điện tử. Nó được điều khiển bằng mắt người, dựa trên một cột lửa đang gầm lên giữa nhà máy.
+
+Năm 1856, Bessemer trình bày phương pháp của mình dưới một cái tên gần như khiêu khích: sản xuất sắt mà không cần nhiên liệu.
+
+Ý tưởng lập tức gây chấn động. Nếu nó hoạt động, thép có thể được làm nhanh hơn rất nhiều và với khối lượng lớn hơn trước. Các nhà sản xuất mua quyền sử dụng quy trình. Họ xây lò, đổ gang vào, bật luồng khí và chờ kim loại kỳ diệu xuất hiện.
+
+Nhưng nhiều mẻ thép lại giòn, nóng giòn hoặc hoàn toàn không đạt yêu cầu.
+
+Cùng một chiếc lò. Cùng một luồng khí. Cùng quy trình Bessemer mô tả. Tại sao Bessemer làm được, còn họ thất bại?
+
+Câu trả lời nằm trong quặng sắt.
+
+Nguồn gang Bessemer sử dụng có hàm lượng phosphorus thấp. Nhưng nhiều nhà máy khác dùng quặng chứa nhiều phosphorus. Lớp lót axit trong lò Bessemer ban đầu không thể loại bỏ nguyên tố này hiệu quả. Chỉ một lượng không phù hợp còn sót lại cũng có thể khiến thép trở nên giòn, đặc biệt trong điều kiện lạnh.
+
+Đây là loại thất bại nguy hiểm nhất trong kỹ thuật: cỗ máy vẫn chạy, kim loại vẫn chảy ra, sản phẩm trông vẫn giống thép, nhưng cấu trúc bên trong đã sai.
+
+Và phosphorus chưa phải vấn đề duy nhất. Nếu thổi khí cho đến khi phần lớn carbon bị loại bỏ, làm sao đưa chính xác lượng carbon cần thiết trở lại? Làm sao kiểm soát oxy dư và khiến chất lượng giữa các mẻ ổn định?
+
+Một nhà luyện kim tên Robert Mushet đưa ra phần quan trọng của câu trả lời. Thay vì cố dừng phản ứng đúng tại một điểm gần như không thể nhìn thấy, có thể thổi để loại bỏ phần lớn carbon trước, rồi bổ sung một hợp kim giàu mangan và carbon trở lại. Mangan giúp xử lý tác động bất lợi của oxy, còn carbon được đưa về mức mong muốn.
+
+Nói cách khác, người ta không còn cố giữ chính xác một lượng carbon giữa cơn bão lửa. Họ xóa gần như sạch rồi chủ động viết lại thành phần của thép.
+
+Nhưng phosphorus vẫn khóa phần lớn nguồn quặng ngoài cánh cửa. Phải đến những cải tiến sau này, nổi bật là quy trình lót bazơ gắn với Sidney Gilchrist Thomas và Percy Gilchrist, phosphorus mới có thể được đưa vào xỉ và loại bỏ hiệu quả hơn.
+
+Đây là phần lịch sử thường bị bỏ qua. Thế giới không được thay đổi bởi một khoảnh khắc thiên tài duy nhất. Bessemer tạo ra bước nhảy lớn. Nhưng Mushet, Göran Göransson, Sidney Thomas, Percy Gilchrist và nhiều kỹ sư khác mới biến ý tưởng đó thành một hệ thống đủ ổn định để công nghiệp tin tưởng.
+
+Và khi hệ thống cuối cùng hoạt động, thứ thay đổi đầu tiên không phải đường chân trời của thành phố. Đó là đường ray.
+
+Đường ray bằng sắt phải chịu bánh tàu nặng lặp đi lặp lại trên cùng một dải kim loại. Chúng mòn, biến dạng và phải thay thế thường xuyên. Thép bền hơn giúp ray chịu tải tốt hơn và phục vụ lâu hơn. Khi thép có thể được sản xuất rẻ với số lượng lớn, mạng lưới đường sắt có thể mở rộng nhanh hơn, vận chuyển nhiều hàng hóa hơn và dùng đầu máy nặng hơn.
+
+Nhưng đường sắt không chỉ tiêu thụ thép. Nó còn vận chuyển quặng sắt, than và sản phẩm của các nhà máy thép. Thép làm đường sắt lớn lên, rồi chính đường sắt lại làm ngành thép lớn lên. Hai hệ thống khuếch đại lẫn nhau.
+
+Sau đường ray là cầu. Nhịp cầu có thể dài hơn. Tải trọng có thể lớn hơn. Sau cầu là tàu biển, nồi hơi, máy công cụ và khung nhà.
+
+Trước khi thép rẻ xuất hiện, các tòa nhà cao bị giới hạn bởi những bức tường chịu lực dày và nặng. Càng xây cao, tầng dưới càng phải dày để đỡ toàn bộ phần phía trên. Nhưng khi tải trọng được chuyển sang một bộ khung thép, tòa nhà không còn phải đứng bằng những bức tường khổng lồ. Nó có thể cao hơn, nhẹ hơn và mở ra nhiều diện tích cửa sổ hơn.
+
+Nhà chọc trời không chỉ là một phong cách kiến trúc. Nó là hậu quả trực tiếp của việc con người học được cách sản xuất hàng loạt một bộ xương nhân tạo.
+
+Rồi một nghịch lý mới xuất hiện. Quy trình Bessemer đã tạo ra ngành thép hiện đại, nhưng chính ngành thép đó cuối cùng lại vượt qua nó.
+
+Các quy trình lò Martin, lò oxy bazơ và lò hồ quang điện dần cho phép kiểm soát thành phần tốt hơn, sử dụng nhiều loại nguyên liệu hơn và đáp ứng những loại thép khắt khe hơn. Đến giữa thế kỷ hai mươi, lò Bessemer cổ điển dần rời khỏi vị trí trung tâm.
+
+Nhưng nếu nhìn vào một lò oxy bazơ hiện đại, bạn vẫn thấy bóng dáng của ý tưởng cũ. Một bình chuyển đổi khổng lồ nhận gang nóng chảy. Oxy được dùng để đốt bỏ carbon. Phản ứng tự tạo ra lượng nhiệt khủng khiếp. Ngày nay, một lò hiện đại có thể biến hàng trăm tấn nguyên liệu thành thép trong chưa đầy một giờ.
+
+Khác biệt là Bessemer dùng không khí, trong đó phần lớn là nitrogen không tham gia phản ứng. Lò hiện đại dùng oxy tinh khiết, kiểm soát hóa học chính xác hơn và xử lý một khối lượng mà những người thợ thế kỷ mười chín khó tưởng tượng nổi.
+
+Vì vậy, chiếc lò hình quả lê năm 1856 không còn thống trị nhà máy. Nhưng logic của nó vẫn còn sống.
+
+Lần tới khi bạn nhìn một đoàn tàu chạy qua cầu thép, một cần cẩu nâng hàng hoặc một tòa nhà vươn lên khỏi đường chân trời, hãy nhớ rằng bộ xương của thế giới hiện đại bắt đầu từ một nghịch lý rất nhỏ.
+
+Một người đàn ông thổi không khí lạnh vào kim loại nóng chảy.
+
+Và thay vì làm ngọn lửa tắt đi, luồng không khí đó đã khiến cả thời đại công nghiệp bùng cháy.

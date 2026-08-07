@@ -1,0 +1,32 @@
+seed_id,niche_cluster,seed_keyword,viewer_problem_or_promise,format_hypothesis,target_language,status,notes
+S01,AI productivity,ai workflows for small business,Save time on repeatable admin work,screen-recorded tutorial,English,active,Must show original workflow and result
+S02,AI productivity,notion systems for freelancers,Organise client work without complexity,build-with-me tutorial,English,active,Strong template lead magnet potential
+S03,AI productivity,google sheets automation no code,Automate spreadsheet work without programming,step-by-step tutorial,English,active,Use original examples and files
+S04,AI productivity,excel automation for small business,Reduce manual reporting and operations,case-study tutorial,English,active,Target operators not generic Excel tips
+S05,AI productivity,personal knowledge management beginner,Build a system to remember and act on ideas,explainer plus demo,English,active,Avoid abstract productivity advice
+S06,career systems,resume strategy remote jobs,Improve job applications for remote roles,teardown and rewrite,English,active,No job guarantees
+S07,career systems,freelance client onboarding system,Run client work professionally from day one,template walkthrough,English,active,Service-business audience
+S08,career systems,async communication for remote teams,Work clearly across time zones,scenario-based explainer,English,active,Global workplace problem
+S09,career systems,small business operations systems,Replace operational chaos with simple systems,case-study breakdown,English,active,Choose one business type per video
+S10,career systems,decision making frameworks at work,Make better work decisions under uncertainty,story-led explainer,English,active,Needs distinctive examples
+S11,technology literacy,personal cybersecurity for beginners,Protect accounts and devices without jargon,practical checklist,English,active,High trust and freshness requirement
+S12,technology literacy,digital privacy for beginners,Control personal data and online exposure,practical explainer,English,active,Do not overstate security claims
+S13,technology literacy,home networking for beginners,Fix and understand home Wi-Fi,visual tutorial,English,active,Hardware examples must be current
+S14,technology literacy,smart home automation beginner,Build useful home automations,project tutorial,English,active,Show real setup and outcomes
+S15,technology literacy,computer maintenance for beginners,Make a computer last longer,diagnostic tutorial,English,active,Avoid dangerous repair advice
+S16,explained systems,supply chain explained,Understand how everyday products move,animated case study,English,active,Use cited primary sources
+S17,explained systems,semiconductor industry explained,Understand the chips behind modern products,visual explainer,English,active,Strong visual storytelling needed
+S18,explained systems,energy transition explained,Understand changes in power and infrastructure,data-led explainer,English,active,Keep politics balanced and sourced
+S19,explained systems,how cities work explained,Understand urban systems behind daily life,animated explainer,English,active,Choose concrete city problems
+S20,explained systems,space industry explained,Understand the economics and engineering of space,case study,English,active,Avoid recycled launch footage
+S21,practical learning,3d printing beginner projects,Make useful objects with a first 3D printer,project tutorial,English,active,Original project footage required
+S22,practical learning,urban gardening small spaces,Grow food and plants in limited space,experiment diary,English,active,Use real outcomes including failures
+S23,practical learning,espresso at home beginner,Make better coffee without cafe prices,side-by-side experiment,English,active,Product-dependent but evergreen
+S24,practical learning,mechanical keyboard mod beginner,Improve typing feel with accessible mods,build tutorial,English,active,Hands-on filming differentiates
+S25,practical learning,repair instead of replace electronics,Extend the life of everyday electronics,diagnostic and repair story,English,active,Follow safety practices
+S26,story-led education,business case study breakdown,Learn strategy from real company decisions,documentary case study,English,active,Use original analysis not stock-only videos
+S27,story-led education,engineering failures explained,Understand why designed systems fail,visual forensic story,English,active,Use licensed diagrams and sources
+S28,story-led education,hidden history of everyday things,See the unexpected origin of normal objects,curiosity documentary,English,active,Primary-source research matters
+S29,story-led education,psychology of decision making,Understand cognitive errors in daily choices,story-led explainer,English,active,No therapy or clinical claims
+S30,story-led education,how products are designed,See trade-offs behind familiar product design,design teardown,English,active,Use original diagrams and commentary
+

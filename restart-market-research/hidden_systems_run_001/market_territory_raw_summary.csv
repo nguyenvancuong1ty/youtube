@@ -1,0 +1,5 @@
+market_id,market_name,market_language,viewer_territory_retrieval_label,qualifying_videos_raw,winning_channels_raw,winning_channels_with_age_scan,median_first_public_upload_age_months_raw,winning_channels_under_12_months_raw,pct_winning_channels_under_12_months_raw,youngest_winning_channel_age_months_raw,manual_review_required
+M01,United States,English,cold_chain_and_global_logistics,14,12,12,33.7,4,33.3,3.2,TRUE
+M01,United States,English,industrial_production_systems,17,14,14,8.6,8,57.1,0.5,TRUE
+M01,United States,English,materials_that_built_modernity,15,11,11,17.5,5,45.5,3.4,TRUE
+M01,United States,English,water_sanitation_and_power,9,9,9,6.1,5,55.6,2.5,TRUE
