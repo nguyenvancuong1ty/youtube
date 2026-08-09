@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production Studio — Multi-Renderer Video Canvas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=17861720">
+</head>
+<body>
+
+  <!-- Header Bar -->
+  <header class="app-header">
+    <div class="brand-group">
+      <div class="logo-icon">🎬</div>
+      <div class="brand-text">
+        <h1>PRODUCTION STUDIO <span class="badge-pro">CANVAS</span></h1>
+        <p class="subtitle" id="project-title">Ocean Friend VI (Point Nemo Survival)</p>
+      </div>
+    </div>
+
+    <!-- Progress Meter -->
+    <div class="progress-container">
+      <div class="progress-meta">
+        <span class="label">Tiến độ sản xuất 54 Shots:</span>
+        <span class="value" id="progress-text">0 / 54 (0.0%)</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-bar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="header-actions">
+      <div class="strategy-summary" id="strategy-summary" aria-label="Phân bổ renderer"></div>
+
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">Tất cả (54)</button>
+        <button class="filter-btn" data-filter="pending">Chờ gen</button>
+        <button class="filter-btn" data-filter="completed">Đã xong</button>
+      </div>
+
+      <button class="action-btn secondary" id="btn-reset-view" title="Căn giữa Canvas">🎯 Căn giữa</button>
+      <button class="action-btn secondary" id="btn-play-sequence" title="Xem chuỗi clip đã xong">▶️ Play Sequence</button>
+      <a href="https://flow.google" target="_blank" rel="noopener noreferrer" class="action-btn flow-btn">🌐 Mở Google Flow</a>
+      <button class="action-btn primary" id="btn-render-final">🚀 Render Final MP4</button>
+    </div>
+
+  </header>
+
+  <!-- Main Canvas Viewport -->
+  <main class="canvas-viewport" id="canvas-viewport">
+    <div class="canvas-world" id="canvas-world">
+      <!-- SVG Connector Lines between Nodes -->
+      <svg class="connections-layer" id="connections-layer"></svg>
+
+      <!-- Nodes Container -->
+      <div class="nodes-layer" id="nodes-layer">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+
+    <!-- Canvas Floating Navigation Controls -->
+    <div class="canvas-controls">
+      <button class="ctrl-btn" id="btn-zoom-in" title="Phóng to">+</button>
+      <button class="ctrl-btn" id="btn-zoom-out" title="Thu nhỏ">−</button>
+      <button class="ctrl-btn" id="btn-zoom-fit" title="Thu phóng vừa màn hình">⛶</button>
+    </div>
+
+    <!-- Anchor Reference Drawer (Quick Peek) -->
+    <div class="anchor-sidebar" id="anchor-sidebar">
+      <div class="anchor-header">
+        <h3>📌 Master Anchors (Stage 5)</h3>
+        <button class="toggle-anchor-btn" id="toggle-anchor-btn">◀</button>
+      </div>
+      <div class="anchor-body">
+        <div class="anchor-card">
+          <div class="anchor-label">🧑 Nhân vật "Thằng Cốt"</div>
+          <img src="/api/assets/character_friend_anchor.jpg" alt="Character Anchor" class="anchor-img" id="img-character-anchor">
+        </div>
+        <div class="anchor-card">
+          <div class="anchor-label">🦈 Cá Mập Vây Trắng</div>
+          <img src="/api/assets/oceanic_whitetip_shark_anchor.jpg" alt="Shark Anchor" class="anchor-img" id="img-shark-anchor">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Sequence Player Modal -->
+  <div class="modal-overlay" id="sequence-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>🎬 Sequence Timeline Player</h2>
+        <button class="close-modal-btn" id="close-sequence-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="video-container">
+          <video id="sequence-video" controls autoplay></video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast-notification"></div>
+
+  <!-- Scripts -->
+  <script src="app.js?v=17861720"></script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # New data collection pipeline
 
+> Production work is tracked separately. To resume script/TTS and the 10-stage video flow in a new session, read [`../PIPELINE_COMMON.md`](../PIPELINE_COMMON.md), then [`../PIPELINE_STATE.md`](../PIPELINE_STATE.md).
+
 This folder starts the market research again using the video-first and viewer-cluster-first method.
 
 ## 1. Create native-language queries
@@ -43,4 +45,3 @@ Use the summary only after manual review. The candidate that wins on raw data is
 - market_territory_raw_summary.csv: unreviewed diagnostic only.
 - manual_viewer_review.csv: human validation and viewer clustering.
 - viewer_cluster_summary.csv: the decision table after review.
-

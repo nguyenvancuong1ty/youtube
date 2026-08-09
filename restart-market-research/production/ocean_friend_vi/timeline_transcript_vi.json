@@ -1,0 +1,437 @@
+{
+  "total_duration": 223.104,
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "start": 0.0,
+      "end": 9.07,
+      "duration": 9.07,
+      "paragraph": 1,
+      "text": "Nếu một ngày đẹp trời, bạn quyết định thắt chặt tình anh em bằng cách bốc thằng cốt của mình ném thẳng ra giữa đại dương cách đất liền 2.700 km, điều gì sẽ xảy ra với cơ thể nó trong 72 giờ tới?"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "start": 9.07,
+      "end": 12.796,
+      "duration": 3.727,
+      "paragraph": 2,
+      "text": "Chào mừng bạn và nó đến với Point Nemo, cực bất khả tiếp cận của đại dương."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "start": 12.796,
+      "end": 15.939,
+      "duration": 3.143,
+      "paragraph": 2,
+      "text": "Đây là điểm nằm xa mọi vùng đất có người ở nhất trên Trái Đất."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "start": 15.939,
+      "end": 17.196,
+      "duration": 1.257,
+      "paragraph": 2,
+      "text": "Để bạn dễ hình dung:"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "start": 17.196,
+      "end": 27.164,
+      "duration": 9.968,
+      "paragraph": 2,
+      "text": "Nếu thằng cốt của bạn ngước cổ lên trời, những con người ở gần nó nhất lúc này không phải là ngư dân hay thủy thủ, mà chính là các phi hành gia trên Trạm Vũ trụ Quốc tế ISS đang bay lơ lửng cách nó 400 km trên đầu."
+    },
+    {
+      "shot_id": "SHOT_06",
+      "start": 27.164,
+      "end": 30.891,
+      "duration": 3.727,
+      "paragraph": 2,
+      "text": "Thậm chí, phi hành gia còn gần nó hơn bất kỳ ai dưới mặt đất tới tận 6 lần."
+    },
+    {
+      "shot_id": "SHOT_07",
+      "start": 30.891,
+      "end": 34.483,
+      "duration": 3.592,
+      "paragraph": 3,
+      "text": "Thằng cốt của bạn rơi xuống nước với một chiếc phao cứu sinh tiêu chuẩn."
+    },
+    {
+      "shot_id": "SHOT_08",
+      "start": 34.483,
+      "end": 37.042,
+      "duration": 2.559,
+      "paragraph": 3,
+      "text": "Nó nghĩ nó sẽ thảnh thơi tắm biển ngắm hoàng hôn?"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "start": 37.042,
+      "end": 37.76,
+      "duration": 0.718,
+      "paragraph": 3,
+      "text": "Nhầm to."
+    },
+    {
+      "shot_id": "SHOT_10",
+      "start": 37.76,
+      "end": 42.385,
+      "duration": 4.625,
+      "paragraph": 3,
+      "text": "Kẻ thù đầu tiên tìm đến nó không phải là quái vật biển sâu, mà là Định luật Nhiệt động lực học."
+    },
+    {
+      "shot_id": "SHOT_11",
+      "start": 42.385,
+      "end": 44.809,
+      "duration": 2.425,
+      "paragraph": 4,
+      "text": "Nước có độ dẫn nhiệt cao gấp 24 lần không khí."
+    },
+    {
+      "shot_id": "SHOT_12",
+      "start": 44.809,
+      "end": 49.434,
+      "duration": 4.625,
+      "paragraph": 4,
+      "text": "Nghĩa là cơ thể nó đang bị nước biển hút cạn nhiệt lượng nhanh như cách nó tiêu tiền lương vậy."
+    },
+    {
+      "shot_id": "SHOT_13",
+      "start": 49.434,
+      "end": 53.43,
+      "duration": 3.996,
+      "paragraph": 4,
+      "text": "Ở vùng biển 15 đến 18 độ C, chỉ sau 30 phút, não bộ sẽ phát tín hiệu báo động đỏ:"
+    },
+    {
+      "shot_id": "SHOT_14",
+      "start": 53.43,
+      "end": 57.157,
+      "duration": 3.727,
+      "paragraph": 4,
+      "text": "co rút toàn bộ mạch máu ở tay và chân để dồn máu nóng về bảo vệ tim và não."
+    },
+    {
+      "shot_id": "SHOT_15",
+      "start": 57.157,
+      "end": 58.144,
+      "duration": 0.988,
+      "paragraph": 5,
+      "text": "Hậu quả là gì?"
+    },
+    {
+      "shot_id": "SHOT_16",
+      "start": 58.144,
+      "end": 61.063,
+      "duration": 2.918,
+      "paragraph": 5,
+      "text": "Tứ chi của nó sẽ tê dại, cơ bắp cứng đờ như hai thanh gỗ."
+    },
+    {
+      "shot_id": "SHOT_17",
+      "start": 61.063,
+      "end": 63.936,
+      "duration": 2.874,
+      "paragraph": 5,
+      "text": "Lúc này, bảo nó tự bơi một sải cũng là điều bất khả thi."
+    },
+    {
+      "shot_id": "SHOT_18",
+      "start": 63.936,
+      "end": 70.402,
+      "duration": 6.465,
+      "paragraph": 6,
+      "text": "Sau 12 tiếng trôi dạt dưới cái nắng thiêu đốt ban ngày và cái rét thấu xương ban đêm, một cơn khát cháy họng sẽ bóp nghẹt cuống họng nó."
+    },
+    {
+      "shot_id": "SHOT_19",
+      "start": 70.402,
+      "end": 72.692,
+      "duration": 2.29,
+      "paragraph": 6,
+      "text": "Nhìn xung quanh toàn là nước, nó sẽ tự nhủ:"
+    },
+    {
+      "shot_id": "SHOT_20",
+      "start": 72.692,
+      "end": 74.982,
+      "duration": 2.29,
+      "paragraph": 6,
+      "text": "\"Nhấp một ngụm nhỏ chắc chẳng sao đâu nhỉ?\""
+    },
+    {
+      "shot_id": "SHOT_21",
+      "start": 74.982,
+      "end": 77.72,
+      "duration": 2.739,
+      "paragraph": 7,
+      "text": "Đây chính là lúc bản án tử hình sinh học được ký tên."
+    },
+    {
+      "shot_id": "SHOT_22",
+      "start": 77.72,
+      "end": 83.692,
+      "duration": 5.972,
+      "paragraph": 7,
+      "text": "Nước biển có độ mặn trung bình khoảng 3,5%, trong khi thận người chỉ có thể xử lý chất lỏng có nồng độ muối tối đa khoảng 2%."
+    },
+    {
+      "shot_id": "SHOT_23",
+      "start": 83.692,
+      "end": 91.37,
+      "duration": 7.678,
+      "paragraph": 7,
+      "text": "Để đào thải lượng muối từ một ngụm nước biển vừa uống, thận của nó sẽ bị ép phải rút ngược nước tinh khiết từ chính các tế bào trong cơ thể để pha loãng nước tiểu."
+    },
+    {
+      "shot_id": "SHOT_24",
+      "start": 91.37,
+      "end": 92.133,
+      "duration": 0.763,
+      "paragraph": 8,
+      "text": "Nghĩa là:"
+    },
+    {
+      "shot_id": "SHOT_25",
+      "start": 92.133,
+      "end": 94.692,
+      "duration": 2.559,
+      "paragraph": 8,
+      "text": "Càng uống nước biển, nó càng chết khát nhanh hơn."
+    },
+    {
+      "shot_id": "SHOT_26",
+      "start": 94.692,
+      "end": 98.15,
+      "duration": 3.457,
+      "paragraph": 8,
+      "text": "Tế bào não mất nước sẽ bắt đầu co rút, gây ra chứng mê sảng cấp tính."
+    },
+    {
+      "shot_id": "SHOT_27",
+      "start": 98.15,
+      "end": 103.403,
+      "duration": 5.253,
+      "paragraph": 8,
+      "text": "Nó sẽ bắt đầu thấy quán trà sữa, thấy mẹ nó gọi về ăn cơm, hoặc thấy bạn đang đứng giữa biển vẫy tay chào nó."
+    },
+    {
+      "shot_id": "SHOT_28",
+      "start": 103.403,
+      "end": 104.84,
+      "duration": 1.437,
+      "paragraph": 9,
+      "text": "Có một sự thật trớ trêu:"
+    },
+    {
+      "shot_id": "SHOT_29",
+      "start": 104.84,
+      "end": 107.354,
+      "duration": 2.514,
+      "paragraph": 9,
+      "text": "Đại dương mở thực chất là một \"sa mạc sinh học\"."
+    },
+    {
+      "shot_id": "SHOT_30",
+      "start": 107.354,
+      "end": 116.064,
+      "duration": 8.71,
+      "paragraph": 9,
+      "text": "Nước biển ở Point Nemo trong vắt và có màu xanh thẳm như ngọc bích không phải vì nó sạch, mà vì ở đây cực kỳ nghèo dinh dưỡng, gần như không có thực vật phù du, nghĩa là không có cá nhỏ."
+    },
+    {
+      "shot_id": "SHOT_31",
+      "start": 116.064,
+      "end": 117.322,
+      "duration": 1.257,
+      "paragraph": 10,
+      "text": "Nhưng đừng vội mừng."
+    },
+    {
+      "shot_id": "SHOT_32",
+      "start": 117.322,
+      "end": 123.428,
+      "duration": 6.106,
+      "paragraph": 10,
+      "text": "Ở nơi sa mạc này, bất kỳ thứ gì nổi lềnh bềnh trên mặt nước cũng trở thành \"ốc đảo di động\" thu hút những kẻ săn mồi lang thang."
+    },
+    {
+      "shot_id": "SHOT_33",
+      "start": 123.428,
+      "end": 127.828,
+      "duration": 4.4,
+      "paragraph": 10,
+      "text": "Và vị khách đầu tiên đến thăm thằng cốt của bạn rất có thể là Cá mập vây trắng viễn dương."
+    },
+    {
+      "shot_id": "SHOT_34",
+      "start": 127.828,
+      "end": 130.701,
+      "duration": 2.874,
+      "paragraph": 11,
+      "text": "Loài này không vồ vập tấn công như trong phim Hollywood."
+    },
+    {
+      "shot_id": "SHOT_35",
+      "start": 130.701,
+      "end": 133.306,
+      "duration": 2.604,
+      "paragraph": 11,
+      "text": "Chúng là những kẻ cơ hội kiên nhẫn nhất hành tinh."
+    },
+    {
+      "shot_id": "SHOT_36",
+      "start": 133.306,
+      "end": 140.49,
+      "duration": 7.184,
+      "paragraph": 11,
+      "text": "Chúng sẽ bơi thành những vòng tròn hẹp dần dưới chân thằng cốt của bạn, dùng các giác quan cảm ứng điện trường để quét nhịp tim đang đập loạn xạ của nó."
+    },
+    {
+      "shot_id": "SHOT_37",
+      "start": 140.49,
+      "end": 142.69,
+      "duration": 2.2,
+      "paragraph": 11,
+      "text": "Chúng chỉ đang chờ đợi một điều duy nhất:"
+    },
+    {
+      "shot_id": "SHOT_38",
+      "start": 142.69,
+      "end": 145.069,
+      "duration": 2.38,
+      "paragraph": 11,
+      "text": "xem miếng mồi này khi nào thì ngừng cựa quậy."
+    },
+    {
+      "shot_id": "SHOT_39",
+      "start": 145.069,
+      "end": 149.514,
+      "duration": 4.445,
+      "paragraph": 12,
+      "text": "Bước sang ngày thứ 3, cơ thể thằng cốt của bạn chính thức đầu hàng trước hóa học và vật lý."
+    },
+    {
+      "shot_id": "SHOT_40",
+      "start": 149.514,
+      "end": 153.51,
+      "duration": 3.996,
+      "paragraph": 12,
+      "text": "Hiện tượng ngâm nước kéo dài kết hợp với muối biển sẽ phá hủy hàng rào bảo vệ da."
+    },
+    {
+      "shot_id": "SHOT_41",
+      "start": 153.51,
+      "end": 159.123,
+      "duration": 5.612,
+      "paragraph": 12,
+      "text": "Từng mảng da bắt đầu nứt nẻ và bong tróc thành những vết loét hở, rát buốt như bị tạt axit mỗi khi sóng biển táp vào."
+    },
+    {
+      "shot_id": "SHOT_42",
+      "start": 159.123,
+      "end": 162.76,
+      "duration": 3.637,
+      "paragraph": 13,
+      "text": "Nhưng thứ giết chết nó nhanh hơn cả thể xác chính là sự tra tấn thị giác."
+    },
+    {
+      "shot_id": "SHOT_43",
+      "start": 162.76,
+      "end": 169.449,
+      "duration": 6.69,
+      "paragraph": 13,
+      "text": "Xung quanh nó là một đường chân trời 360 độ phẳng lì tuyệt đối, không một ngọn cây, không một cánh chim, không một thanh âm của nền văn minh."
+    },
+    {
+      "shot_id": "SHOT_44",
+      "start": 169.449,
+      "end": 177.442,
+      "duration": 7.992,
+      "paragraph": 13,
+      "text": "Bộ não người vốn được tiến hóa để nhận diện các mốc không gian trên đất liền; khi bị ném vào sự trống rỗng vô tận này, hệ thống cảm quan sẽ tự sụp đổ vì thiếu kích thích."
+    },
+    {
+      "shot_id": "SHOT_45",
+      "start": 177.442,
+      "end": 180.36,
+      "duration": 2.918,
+      "paragraph": 13,
+      "text": "Nó sẽ hoàn toàn mất khái niệm về thời gian và không gian."
+    },
+    {
+      "shot_id": "SHOT_46",
+      "start": 180.36,
+      "end": 186.287,
+      "duration": 5.927,
+      "paragraph": 14,
+      "text": "Sau 72 giờ, bài học lớn nhất mà thằng cốt của bạn nhận ra không phải là cách sinh tồn, mà là sự khiêm nhường trước tự nhiên."
+    },
+    {
+      "shot_id": "SHOT_47",
+      "start": 186.287,
+      "end": 194.548,
+      "duration": 8.261,
+      "paragraph": 15,
+      "text": "Suốt hàng triệu năm tiến hóa, tổ tiên loài người đã đánh đổi vây cá, lớp da chống thấm và khả năng chịu lạnh để đổi lấy đôi chân đi trên đất liền và bộ não tiêu tốn năng lượng."
+    },
+    {
+      "shot_id": "SHOT_48",
+      "start": 194.548,
+      "end": 201.148,
+      "duration": 6.6,
+      "paragraph": 15,
+      "text": "Khi tước bỏ toàn bộ công nghệ tàu bè và nhà cửa, con người giữa đại dương mở chẳng khác nào một cọng cỏ khô trước máy xay sinh tố khổng lồ."
+    },
+    {
+      "shot_id": "SHOT_49",
+      "start": 201.148,
+      "end": 205.908,
+      "duration": 4.759,
+      "paragraph": 16,
+      "text": "Vậy nên, muốn thử thách tình bạn thì cùng lắm rủ nhau đi leo núi hoặc cày deadline xuyên đêm thôi."
+    },
+    {
+      "shot_id": "SHOT_50",
+      "start": 205.908,
+      "end": 209.14,
+      "duration": 3.233,
+      "paragraph": 16,
+      "text": "Đừng dại mà ném nó ra biển, vì đại dương không bao giờ biết đùa."
+    },
+    {
+      "shot_id": "SHOT_51",
+      "start": 209.14,
+      "end": 213.989,
+      "duration": 4.849,
+      "paragraph": 17,
+      "text": "Nếu bị ném ra Point Nemo, bạn nghĩ thằng cốt của bạn sẽ trụ được bao nhiêu tiếng trước khi xin hàng?"
+    },
+    {
+      "shot_id": "SHOT_52",
+      "start": 213.989,
+      "end": 216.19,
+      "duration": 2.2,
+      "paragraph": 17,
+      "text": "Hay nó sẽ uống cạn luôn nước biển vì đói?"
+    },
+    {
+      "shot_id": "SHOT_53",
+      "start": 216.19,
+      "end": 219.288,
+      "duration": 3.098,
+      "paragraph": 17,
+      "text": "Tag ngay tên nó dưới phần bình luận để lên kèo thử thách nhé."
+    },
+    {
+      "shot_id": "SHOT_54",
+      "start": 219.288,
+      "end": 223.104,
+      "duration": 3.816,
+      "paragraph": 17,
+      "text": "Nhớ bấm Like và Đăng ký kênh để không bỏ lỡ những kịch bản điên rồ tiếp theo."
+    }
+  ]
+}

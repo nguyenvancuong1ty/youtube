@@ -24,6 +24,18 @@ dist/
 build/
 out/
 *.mp4
+.remotion/
+
+# Generated production media. Keep project manifests, prompts, and state files tracked.
+restart-market-research/production/*/assets/
+restart-market-research/production/*/clips/
+restart-market-research/production/*/renders/
+restart-market-research/production/*/concat_list.txt
+restart-market-research/production/*/*.mp3
+restart-market-research/production/*/*.wav
+restart-market-research/production/*/*.m4a
+restart-market-research/production/*/*.srt
+restart-market-research/production/*/*.vtt
 
 # Editor and operating-system files
 .DS_Store

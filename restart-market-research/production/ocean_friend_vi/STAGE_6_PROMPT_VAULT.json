@@ -1,0 +1,328 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "character",
+      "director_prompt": "Extreme wide cinematic aerial drone shot, high altitude looking down at the vast boundless sapphire blue South Pacific Ocean with zero land in sight. A 3D stylized cartoon vinyl voyager figurine with round glasses descends from the high sky and splashes comically right into an orange lifebuoy ring floating on the open sea, creating white foam ripples. High spatial depth, natural sunlight reflecting on ocean waves, 8k resolution, cinematic 16:9"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "continuity_last_frame",
+      "director_prompt": "Cinematic extreme wide pull-out shot at Point Nemo oceanic pole of inaccessibility. Camera pulls high up and orbits 360 degrees, revealing the tiny orange lifebuoy and cartoon character as a minuscule solitary speck in the center of an infinite, endless deep sapphire blue ocean with flat horizon line. Extreme sense of vastness and geographical isolation, sunny maritime atmosphere, National Geographic ocean cinematography, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "3D holographic cartographic map interface displaying Earth globe, a glowing cyan 2,688 km radial boundary circle expanding smoothly across the South Pacific to three distant island coordinate pins (Ducie, Maher, Motu Nui), clean educational infographic, dark space background, 16:9"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "3D kinetic scale comparison infographic: a horizontal axis spanning 2,700 km across ocean plane pivoting 90 degrees vertically into a 400 km atmospheric axis pointing up to space, sleek minimalist science animation, glowing coordinate markers, 16:9"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic 8k photorealistic footage of the International Space Station ISS orbiting Earth at 400 km altitude, gleaming solar panels catching sunlight against deep black space with curved blue Earth ocean below, NASA space documentary style, 16:9"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "Futuristic split-screen infographic telemetry displaying numerical comparison: 400 km orbital altitude versus 2,700 km land distance with glowing '6.75X CLOSER' proximity badge, clean high-tech science data readout, 16:9"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "3D stylized animation, Medium shot: The friend floating securely inside a standard orange marine lifebuoy with gentle ocean swells., camera motion: Gentle floating camera movement matching sea swell frequency, featuring the cartoon vinyl figurine in orange lifebuoy on sapphire ocean water, vibrant lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "Playful 3D animation, the cartoon vinyl voyager figurine resting inside the orange lifebuoy, Comic daydream bubble pops up over friend's head showing sunbathing with sunglasses and a coconut cocktail., camera motion: Static medium shot with animated overlay bubble, sunny ocean surface with sparkling water ripples, expressive comedy style, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "3D stylized animation, Daydream bubble abruptly bursts into cold ocean mist; sky turns slate grey and friend's smile drops instantly., camera motion: Quick zoom-in on friend's startled face, featuring the cartoon vinyl figurine in orange lifebuoy on sapphire ocean water, vibrant lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_10",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific medical animation, Cinematic text overlay with glowing physics formula for conductive heat loss (Q = k*A*dT/dx) appearing over ocean waves., camera motion: Slow cinematic tracking push-in through water surface, sleek holographic thermal HUD overlay displaying temperature metrics, clean scientific visualization, dark navy clinical aesthetic, 16:9"
+    },
+    {
+      "shot_id": "SHOT_11",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific medical animation, Comparative thermal conductivity infographic: Air (1x) vs Water (24x) bar shooting straight to the top of screen., camera motion: Static motion graphic HUD layout, sleek holographic thermal HUD overlay displaying temperature metrics, clean scientific visualization, dark navy clinical aesthetic, 16:9"
+    },
+    {
+      "shot_id": "SHOT_12",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "3D stylized animation, Thermal camera visualization: Brilliant red/orange body heat rapidly draining away into the surrounding dark blue water., camera motion: Medium thermal imaging shot with floating temperature cursor, featuring the cartoon vinyl figurine in orange lifebuoy on sapphire ocean water, vibrant lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_13",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific medical animation, HUD clock ticks to 30:00; temperature gauge shows 15–18°C water; red warning beacons flash in brain silhouette as mild hypothermia initiates., camera motion: Static medical HUD with pulsing vital sign readouts, sleek holographic thermal HUD overlay displaying temperature metrics, clean scientific visualization, dark navy clinical aesthetic, 16:9"
+    },
+    {
+      "shot_id": "SHOT_14",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D microscopic medical animation, Anatomical vascular animation: Blood vessels in arms and legs violently constrict, clamping peripheral flow to protect heart and brain., camera motion: Slow rotating 3D anatomical cutaway, volumetric cellular illumination, glowing ion particles and red cellular membranes, high definition science documentary grade, 16:9"
+    },
+    {
+      "shot_id": "SHOT_15",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D microscopic medical animation, Camera zooms tightly into the friend's stiffening face with frostbitten pale lips and wide shivering eyes., camera motion: Rapid punch-in zoom onto face, volumetric cellular illumination, glowing ion particles and red cellular membranes, high definition science documentary grade, 16:9"
+    },
+    {
+      "shot_id": "SHOT_16",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific medical visualization, Close-up of rigid blueish hands frozen onto the lifebuoy ropes; muscle twitching ceases as rigidity sets in., camera motion: Macro shot tilting across frozen knuckles, futuristic holographic telemetry overlay, clean medical aesthetic, 16:9"
+    },
+    {
+      "shot_id": "SHOT_17",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "3D stylized animation, Subject attempts to paddle arm in water; limb remains heavy and unresponsive, creating only weak sluggish ripples., camera motion: Side water-level view tracking weak hand splash, featuring the cartoon vinyl figurine in orange lifebuoy on sapphire ocean water, vibrant lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_18",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "Medium close-up 3D animation of the cartoon figurine in orange lifebuoy, Time-lapse transition: Blazing scorching sun morphs into pitch-black freezing night with biting oceanic winds; throat anatomy glows parched orange., camera motion: Accelerated time-lapse orbit around floating buoy, bright maritime sunlight, expressive comedic facial features with round glasses, tactile vinyl texture, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_19",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "Medium close-up 3D animation of the cartoon figurine in orange lifebuoy, First-person POV shot: Looking down at sparkling, pristine blue ocean water stretching endlessly in 360 degrees., camera motion: First-person POV bobbing gently with sea waves, bright maritime sunlight, expressive comedic facial features with round glasses, tactile vinyl texture, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_20",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "character",
+      "director_prompt": "Extreme high-angle panoramic aerial shot, camera slowly ascending into the sky looking straight down at the solitary orange lifebuoy floating in the middle of a colossal deep cobalt blue ocean vortex. Pure oceanic void, epic natural scale, photorealistic water physics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_21",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "3D stylized animation, Macro shot: Drop of seawater touches tongue; sudden red biohazard stamp 'BIOLOGICAL DEATH SENTENCE' slams across frame., camera motion: Extreme macro close-up -> Instant graphic slam, featuring the cartoon vinyl figurine in orange lifebuoy on sapphire ocean water, vibrant lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_22",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific split-screen laboratory infographic comparing seawater osmolarity (3.5% / 1,000 mOsm/L) against human renal filtration capacity (2.0% / 1,200 mOsm/L), clean futuristic typography, glowing cyan and amber data meters, 16:9"
+    },
+    {
+      "shot_id": "SHOT_23",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D microscopic medical animation, 3D Kidney microscopic animation: Renal nephrons forced to pull pure water from surrounding healthy cells to dilute hypertonic sodium for excretion., camera motion: Slow push-in through cellular membrane into nephron lumen, volumetric cellular illumination, glowing ion particles and red cellular membranes, high definition science documentary grade, 16:9"
+    },
+    {
+      "shot_id": "SHOT_24",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "Medium close-up 3D animation of the cartoon figurine in orange lifebuoy, Camera pushes sharply into a pulsing red blood cell rapidly crenating (shriveling) in hypertonic high-sodium plasma., camera motion: Rapid microscopic zoom-in, bright maritime sunlight, expressive comedic facial features with round glasses, tactile vinyl texture, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_25",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D microscopic medical animation, Hydration meter rapidly plummets into the deep red zone as saltwater intake counter increases, showing negative net fluid balance., camera motion: Static digital dial animation with shaking needle, volumetric cellular illumination, glowing ion particles and red cellular membranes, high definition science documentary grade, 16:9"
+    },
+    {
+      "shot_id": "SHOT_26",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D microscopic medical animation, Brain MRI cross-section: Cerebral cortex neurons shrinking from intracellular water loss and misfiring chaotic electric sparks., camera motion: Slow 3D rotation around brain cortex model, volumetric cellular illumination, glowing ion particles and red cellular membranes, high definition science documentary grade, 16:9"
+    },
+    {
+      "shot_id": "SHOT_27",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "Playful 3D animation, the cartoon vinyl voyager figurine resting inside the orange lifebuoy, Hallucination montage: Shimmering surreal mirages of a boba milk tea cup, family dinner table, and viewer waving appear above the sea mist., camera motion: Dreamy fluid pan sweeping across three floating mirage icons, sunny ocean surface with sparkling water ripples, expressive comedy style, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_28",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Camera pulls back sharply into an ultra-wide aerial shot revealing the staggering emptiness of the South Pacific gyre., camera motion: Rapid high-altitude crane pull-back straight up, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_29",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "3D science infographic animation, Split-screen morph: Sahara desert sand dunes morphing seamlessly into the barren blue surface ripples of the open pelagic ocean., camera motion: Horizontal wiping transition across center axis, clean futuristic data display, 16:9"
+    },
+    {
+      "shot_id": "SHOT_30",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Water column scan visual: Ocean water is ultra-clear sapphire due to near-zero chlorophyll and lack of plankton food web., camera motion: Slow underwater downward descent through clear water column, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_31",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Camera plunges into deep abyss below; background lighting transitions rapidly from bright sapphire blue to pitch black., camera motion: Accelerated vertical downward dive into deep water, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_32",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater cinematic wildlife footage, Sonar radar view: The floating lifebuoy acts as a solitary beacon in the barren ocean, attracting roaming pelagic predators., camera motion: Overhead green-tinted sonar radar display with rotating sweep, crystal blue ocean water with natural sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_33",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater cinematic wildlife footage, Cinematic underwater reveal: Massive Oceanic Whitetip Shark (Carcharhinus longimanus) glides in from dark blue haze with rounded white-tipped pectoral fins., camera motion: Slow cinematic side-tracking shot alongside shark profile, crystal blue ocean water with natural sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_34",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater 8k National Geographic documentary footage, a majestic 3D stylized Oceanic Whitetip Shark (Carcharhinus longimanus) with large rounded dorsal fin and mottled white tips gliding gracefully through crystal clear sapphire blue water, volumetric sunbeams penetrating from surface, hydrodynamic fluid motion, cinematic depth of field, 16:9"
+    },
+    {
+      "shot_id": "SHOT_35",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater 8k National Geographic documentary footage, a majestic 3D stylized Oceanic Whitetip Shark (Carcharhinus longimanus) with large rounded dorsal fin and mottled white tips gliding gracefully through crystal clear sapphire blue water, volumetric sunbeams penetrating from surface, hydrodynamic fluid motion, cinematic depth of field, 16:9"
+    },
+    {
+      "shot_id": "SHOT_36",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater camera tracking the Oceanic Whitetip Shark swimming in a wide calm circle below the surface lifebuoy, faint glowing cyan bio-electric sensory field lines radiating around shark snout, crisp sapphire water column with sunbeams, BBC Blue Planet documentary cinematography, 16:9"
+    },
+    {
+      "shot_id": "SHOT_37",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater camera tracking the Oceanic Whitetip Shark swimming in a wide calm circle below the surface lifebuoy, faint glowing cyan bio-electric sensory field lines radiating around shark snout, crisp sapphire water column with sunbeams, BBC Blue Planet documentary cinematography, 16:9"
+    },
+    {
+      "shot_id": "SHOT_38",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater cinematic wildlife footage, Human legs on surface slowly stop paddling from sheer exhaustion; shark ascends 1 meter closer in the water column., camera motion: Underwater shot looking up at motionless legs from beneath, crystal blue ocean water with natural sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_39",
+      "modality": "WILDLIFE_DOCUMENTARY",
+      "anchor_type": "shark",
+      "director_prompt": "Underwater wide angle shot, the Oceanic Whitetip Shark turning smoothly and swimming away into the deep serene blue ocean abyss, calm peaceful resolution, volumetric sunbeams, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_40",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Microscopic dermatological diagram: Hypertonic saltwater eroding and stripping away the skin's protective lipid barrier., camera motion: 3D cross-sectional zoom into skin layers, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_41",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific medical visualization, Graphic medical illustration (safe/stylized): Salt crystals encrusting into cracked epidermal fissures with seawater splash irritation., camera motion: Macro surface view tilting across skin texture, futuristic holographic telemetry overlay, clean medical aesthetic, 16:9"
+    },
+    {
+      "shot_id": "SHOT_42",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "character",
+      "director_prompt": "Cinematic twilight to starry night transition on open ocean, extreme wide shot of the small orange lifebuoy floating calmly under the vast glowing Milky Way galaxy and starry cosmos, sparkling bioluminescent plankton glowing softly in the dark water around the buoy, peaceful and serene mood, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_43",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "character",
+      "director_prompt": "Cinematic twilight to starry night transition on open ocean, extreme wide shot of the small orange lifebuoy floating calmly under the vast glowing Milky Way galaxy and starry cosmos, sparkling bioluminescent plankton glowing softly in the dark water around the buoy, peaceful and serene mood, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_44",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "3D science infographic animation, Visual simulation of spatial disorientation: Spatial grid wires disintegrate into floating particles as brain orientation map crashes., camera motion: Floating disoriented camera wobbling without horizon lock, clean futuristic data display, 16:9"
+    },
+    {
+      "shot_id": "SHOT_45",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Compass needle spinning wildly out of control; analog clock hands detaching and floating away into blue ocean haze., camera motion: Macro shot looking down at tumbling compass and clock, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_46",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "3D educational cladogram animation: ancient Tiktaalik fish transitioning from shallow water onto ancient muddy shore, evolving into early terrestrial tetrapods, clean scientific paleontology animation, 16:9"
+    },
+    {
+      "shot_id": "SHOT_47",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific medical visualization, 3-Stage Evolutionary diagram: (1) Aquatic Ancestor [Fins, Waterproof skin, Cold adaptation] -> (2) Terrestrial Hominid [Bipedal legs, Terrestrial skin, Reduced cold resistance] -> (3) Modern Human [High-calorie Brain: 20% metabolic cost]., camera motion: Smooth horizontal progression track across 3 evolutionary stages, futuristic holographic telemetry overlay, clean medical aesthetic, 16:9"
+    },
+    {
+      "shot_id": "SHOT_48",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "character",
+      "director_prompt": "Extreme high-angle panoramic aerial shot, camera slowly ascending into the sky looking straight down at the solitary orange lifebuoy floating in the middle of a colossal deep cobalt blue ocean vortex. Pure oceanic void, epic natural scale, photorealistic water physics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_49",
+      "modality": "BIO_MEDICAL_3D",
+      "anchor_type": "none",
+      "director_prompt": "3D scientific split-screen laboratory infographic comparing seawater osmolarity (3.5% / 1,000 mOsm/L) against human renal filtration capacity (2.0% / 1,200 mOsm/L), clean futuristic typography, glowing cyan and amber data meters, 16:9"
+    },
+    {
+      "shot_id": "SHOT_50",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Massive dark blue tidal swell crashes dramatically across screen, wiping the frame clean with foaming white water., camera motion: Low-angle dramatic shot tilting up at impending wave collapse, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_51",
+      "modality": "SPATIAL_SCALE",
+      "anchor_type": "none",
+      "director_prompt": "Cinematic extreme wide ocean vista, National Geographic documentary style. Interactive poll UI card overlays on screen with selectable timer buttons: [12 Hours] [24 Hours] [48 Hours] [Instant Surrender]., camera motion: Static motion graphic interactive card layout, endless pristine blue water with natural wave swells and sun caustics, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_52",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "Warm sunny beach setting, two friendly 3D cartoon vinyl figurines smiling happily and sharing a joyful high-five gesture on golden sand with gentle ocean waves in background, heartwarming comedic buddy mood, bright vibrant studio lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_53",
+      "modality": "CHARACTER_PERFORMANCE",
+      "anchor_type": "character",
+      "director_prompt": "3D stylized animation, Comment callout box slides in with animated cursor typing '@BestFriend' and glowing bouncing arrows pointing down to comments., camera motion: Static UI overlay over dimmed ocean backdrop, featuring the cartoon vinyl figurine in orange lifebuoy on sapphire ocean water, vibrant lighting, 8k, 16:9"
+    },
+    {
+      "shot_id": "SHOT_54",
+      "modality": "CARTOGRAPHIC_INFOGRAPHIC",
+      "anchor_type": "none",
+      "director_prompt": "3D animated YouTube Subscribe button popping up with a glowing golden bell notification icon and celebratory gold star particles, dark navy background, clean modern end screen, 16:9"
+    }
+  ]
+}
