@@ -1,8 +1,8 @@
 # Project Production State: Ocean Friend VI
 
 **Directory**: `restart-market-research/production/ocean_friend_vi/`  
-**Last Updated**: 2026-08-08  
-**Current Stage**: Stage 6 Engine Ready -> Hybrid production graph ready for pilot render
+**Last Updated**: 2026-08-09  
+**Current Stage**: Stage 3 Ready -> Chuẩn bị cho MVP Unity Scene DSL (3 Shot Vertical Slice)
 
 ---
 
@@ -27,24 +27,9 @@
 
 ---
 
-## 3. Stage 4: Shot Breakdown Manifests
+## 3. Next Action: Unity 3D Scene DSL MVP (3 Shots)
 
-* **Machine-Readable Source of Truth**: `shot_plan_stage4_rich.json`
-  * Total shots: `54` shots (~4.15s average per shot)
-  * Schema per shot: `shot_id`, `start`, `end`, `duration`, `voice_text`, `visual_action`, `start_frame`, `end_frame`, `camera_motion`, `transition_in`, `transition_out`, `continuity_prev`, `continuity_next`, `hud_graphic`, `sfx_cue`.
-* **Human-Readable Preview Dashboard**: `shot_plan_stage4.md`
-  * Formatted markdown table for review and director auditing.
-
----
-
-## 4. Stage 6: Hybrid Execution Plan
-
-* `execution_plan.json` assigns the 54 timeline-locked shots to two canonical routes: 19 `flow_video` shots and 35 `remotion_composition` shots. Remotion modes are `2p5d_broll`, `infographic`, and `still_motion`.
-* Flow clips use only the supported 4/6/8/10-second source buckets; `trim_out` records the exact removal needed to preserve the narration timeline.
-* Character-performance shots default to cutout compositing, avoiding repeated human-video generation and preserving the frozen Stage 5 character anchor.
-* The six existing Flow clips remain benchmark candidates and must not be overwritten during the hybrid pilot.
-* `atlas-motion-engine` now exposes the `OceanShot` Remotion composition. Production Studio renders a non-destructive MP4 candidate per Remotion node; Promote explicitly backs up and replaces the timeline clip.
-
-## 5. Next Concrete Action
-
-* Produce and review the 12-shot opening pilot through Production Studio: Flow for SHOT_01-02, Remotion infographic/still-motion for SHOT_03-06 and SHOT_10-12, and Remotion 2.5D character B-roll for SHOT_07-09.
+* **Shot 01 (0.0s – 3.8s)**: Khởi đầu trôi dạt tại Point Nemo -> Tạo `shot_01.scene.json`
+* **Shot 02 (3.8s – 8.1s)**: Bối cảnh bản đồ / Tọa độ cô lập -> Tạo `shot_02.scene.json`
+* **Shot 03 (8.1s – 12.3s)**: Tỷ lệ không gian trạm ISS -> Tạo `shot_03.scene.json`
+* Render qua Unity C# Renderer -> Xuất 3 clip MP4 -> Ghép qua FFmpeg với audio & subtitle.

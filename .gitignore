@@ -25,10 +25,21 @@ build/
 out/
 *.mp4
 .remotion/
+blender_shots/
+*.blend
+*.blend1
+*.blend2
+*.blend@
+
+# Local tools and external runtimes
+.tools/
 
 # Generated production media. Keep project manifests, prompts, and state files tracked.
 restart-market-research/production/*/assets/
 restart-market-research/production/*/clips/
+restart-market-research/production/*/clips_*/
+restart-market-research/production/*/scenes/
+restart-market-research/production/*/scenes_*/
 restart-market-research/production/*/renders/
 restart-market-research/production/*/concat_list.txt
 restart-market-research/production/*/*.mp3
@@ -36,6 +47,24 @@ restart-market-research/production/*/*.wav
 restart-market-research/production/*/*.m4a
 restart-market-research/production/*/*.srt
 restart-market-research/production/*/*.vtt
+restart-market-research/production/*/*.log
+restart-market-research/production/*/*.png
+
+# 3D Pipeline temporary QC renders and Unity cache
+pipeline_3d/qc_*/
+pipeline_3d/assets/
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/License/
+*.alf
+*.pidb.meta
+*.pdb.meta
 
 # Editor and operating-system files
 .DS_Store
@@ -44,3 +73,4 @@ Thumbs.db
 .vscode/
 *.swp
 *~
+

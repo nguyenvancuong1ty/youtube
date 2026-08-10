@@ -1,0 +1,220 @@
+{
+  "shot_direction_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "SHOT_001",
+      "beat_id": "BEAT_001",
+      "covered_event_ids": [
+        "EVT_001",
+        "EVT_002"
+      ],
+      "timeline": {
+        "start": 0.0,
+        "end": 5.6
+      },
+      "visual": {
+        "concept": "A friend bodily picks up the victim character and forcefully hurls them out towards an endless ocean expanse.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_friend",
+            "role": "primary",
+            "purpose": "picks up and throws victim"
+          },
+          {
+            "asset": "character_victim",
+            "role": "secondary",
+            "purpose": "is thrown into the distance"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "wide",
+        "composition": "rule_of_thirds",
+        "movement": "track",
+        "focus": "character_friend",
+        "pace": "energetic",
+        "emphasis": "danger"
+      },
+      "animation": [
+        {
+          "actor": "character_friend",
+          "action": "pick_up",
+          "timing": "opening",
+          "intensity": "high"
+        },
+        {
+          "actor": "character_friend",
+          "action": "throw",
+          "timing": "middle",
+          "intensity": "high"
+        },
+        {
+          "actor": "character_victim",
+          "action": "float",
+          "timing": "continuous",
+          "intensity": "moderate"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "distance_marker",
+          "content": "2,700 km",
+          "purpose": "emphasize the vast distance from land",
+          "timing": "closing"
+        }
+      ],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_002",
+      "beat_id": "BEAT_002",
+      "covered_event_ids": [
+        "EVT_003",
+        "EVT_004"
+      ],
+      "timeline": {
+        "start": 5.6,
+        "end": 9.07
+      },
+      "visual": {
+        "concept": "The victim falls through the sky and impacts the ocean surface with a violent splash, floating helplessly.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_victim",
+            "role": "primary",
+            "purpose": "falls and hits the water surface"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "medium",
+        "composition": "centered_iconic",
+        "movement": "slow_descend",
+        "focus": "character_victim",
+        "pace": "measured",
+        "emphasis": "vulnerability"
+      },
+      "animation": [
+        {
+          "actor": "character_victim",
+          "action": "fall",
+          "timing": "opening",
+          "intensity": "high"
+        },
+        {
+          "actor": "character_victim",
+          "action": "impact",
+          "timing": "middle",
+          "intensity": "high"
+        },
+        {
+          "actor": "character_victim",
+          "action": "bob",
+          "timing": "closing",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "timer",
+          "content": "72:00:00",
+          "purpose": "introduce the 72-hour survival clock",
+          "timing": "closing"
+        }
+      ],
+      "transition": "dissolve"
+    },
+    {
+      "shot_id": "SHOT_003",
+      "beat_id": "BEAT_003",
+      "covered_event_ids": [],
+      "timeline": {
+        "start": 9.07,
+        "end": 12.8
+      },
+      "visual": {
+        "concept": "A macro geographic view of Earth focusing on the vast empty expanse of the South Pacific.",
+        "environment": "abstract_diagram",
+        "subjects": [
+          {
+            "asset": "earth_globe",
+            "role": "primary",
+            "purpose": "show global position of Point Nemo"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "diagram",
+        "composition": "centered_iconic",
+        "movement": "pull_back",
+        "focus": "earth_globe",
+        "pace": "slow",
+        "emphasis": "scale"
+      },
+      "animation": [
+        {
+          "actor": "earth_globe",
+          "action": "rotate",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "location_pin",
+          "content": "POINT NEMO",
+          "purpose": "identify the oceanic pole of inaccessibility",
+          "timing": "middle"
+        }
+      ],
+      "transition": "continuous"
+    },
+    {
+      "shot_id": "SHOT_004",
+      "beat_id": "BEAT_004",
+      "covered_event_ids": [],
+      "timeline": {
+        "start": 12.8,
+        "end": 15.939
+      },
+      "visual": {
+        "concept": "Expanding radial rings from Point Nemo stretching thousands of kilometers to distant island coasts.",
+        "environment": "abstract_diagram",
+        "subjects": [
+          {
+            "asset": "earth_globe",
+            "role": "primary",
+            "purpose": "display distance radii to nearest inhabited islands"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "diagram",
+        "composition": "top_down",
+        "movement": "drift",
+        "focus": "earth_globe",
+        "pace": "slow",
+        "emphasis": "information"
+      },
+      "animation": [
+        {
+          "actor": "earth_globe",
+          "action": "pulse",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "radial_overlay",
+          "content": "2,688 km to nearest land",
+          "purpose": "quantify extreme distance from any human presence",
+          "timing": "middle"
+        }
+      ],
+      "transition": "cut"
+    }
+  ]
+}

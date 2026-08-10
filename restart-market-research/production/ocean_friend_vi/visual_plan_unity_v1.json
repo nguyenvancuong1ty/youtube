@@ -1,0 +1,142 @@
+{
+  "visual_plan_version": "1.0",
+  "beats": [
+    {
+      "beat_id": "BEAT_001",
+      "source_shot_ids": [
+        "SHOT_01"
+      ],
+      "event_ids": [
+        "EVT_001",
+        "EVT_002"
+      ],
+      "timeline": {
+        "start": 0.0,
+        "end": 5.6
+      },
+      "narration_summary": "Lifting your best friend and tossing them into the middle of the ocean 2,700 km away.",
+      "viewer_takeaway": "Establish the dramatic and absurd premise of hurling a friend far out into ocean isolation.",
+      "visual_concept": "A friend bodily picks up the victim character and forcefully hurls them out towards an endless ocean expanse.",
+      "visual_type": "character_action",
+      "environment": "ocean_surface",
+      "subjects": [
+        {
+          "asset": "character_friend",
+          "role": "primary",
+          "purpose": "picks up and throws victim"
+        },
+        {
+          "asset": "character_victim",
+          "role": "secondary",
+          "purpose": "is thrown into the distance"
+        }
+      ],
+      "visual_strategy": "Show the dynamic motion of character_friend lifting character_victim and throwing them high into the air towards open sea.",
+      "graphics": [
+        {
+          "type": "distance_marker",
+          "content": "2,700 km",
+          "purpose": "emphasize the vast distance from land"
+        }
+      ]
+    },
+    {
+      "beat_id": "BEAT_002",
+      "source_shot_ids": [
+        "SHOT_01"
+      ],
+      "event_ids": [
+        "EVT_003",
+        "EVT_004"
+      ],
+      "timeline": {
+        "start": 5.6,
+        "end": 9.07
+      },
+      "narration_summary": "What happens to their body over the next 72 hours as they plummet into the sea?",
+      "viewer_takeaway": "Feel the impact and sudden vulnerability of landing alone in open ocean.",
+      "visual_concept": "The victim falls through the sky and impacts the ocean surface with a violent splash, floating helplessly.",
+      "visual_type": "character_action",
+      "environment": "ocean_surface",
+      "subjects": [
+        {
+          "asset": "character_victim",
+          "role": "primary",
+          "purpose": "falls and hits the water surface"
+        }
+      ],
+      "visual_strategy": "Directly present the victim character falling through mid-air and splashing into the deep ocean water.",
+      "graphics": [
+        {
+          "type": "timer",
+          "content": "72:00:00",
+          "purpose": "introduce the 72-hour survival clock"
+        }
+      ],
+      "continuity_note": "Continues trajectory from character being thrown in previous beat."
+    },
+    {
+      "beat_id": "BEAT_003",
+      "source_shot_ids": [
+        "SHOT_02"
+      ],
+      "event_ids": [],
+      "timeline": {
+        "start": 9.07,
+        "end": 12.8
+      },
+      "narration_summary": "Welcome to Point Nemo, the oceanic pole of inaccessibility.",
+      "viewer_takeaway": "Understand Point Nemo as the world's most isolated geographic location.",
+      "visual_concept": "A macro geographic view of Earth focusing on the vast empty expanse of the South Pacific.",
+      "visual_type": "diagram",
+      "environment": "abstract_diagram",
+      "subjects": [
+        {
+          "asset": "earth_globe",
+          "role": "primary",
+          "purpose": "show global position of Point Nemo"
+        }
+      ],
+      "visual_strategy": "Transition from human scale to a planetary map view highlighting the central, featureless position of Point Nemo.",
+      "graphics": [
+        {
+          "type": "location_label",
+          "content": "POINT NEMO",
+          "purpose": "identify the oceanic pole of inaccessibility"
+        }
+      ]
+    },
+    {
+      "beat_id": "BEAT_004",
+      "source_shot_ids": [
+        "SHOT_03"
+      ],
+      "event_ids": [],
+      "timeline": {
+        "start": 12.8,
+        "end": 15.939
+      },
+      "narration_summary": "It is the point furthest from any human-inhabited land on Earth.",
+      "viewer_takeaway": "Visualize the immense buffer of empty ocean surrounding this point in all directions.",
+      "visual_concept": "Expanding radial rings from Point Nemo stretching thousands of kilometers to distant island coasts.",
+      "visual_type": "scale_comparison",
+      "environment": "abstract_diagram",
+      "subjects": [
+        {
+          "asset": "earth_globe",
+          "role": "primary",
+          "purpose": "display distance radii to nearest inhabited islands"
+        }
+      ],
+      "visual_strategy": "Animate expanding distance vectors from Point Nemo outward to demonstrate extreme spatial isolation.",
+      "graphics": [
+        {
+          "type": "distance_radius",
+          "content": "2,688 km to nearest land",
+          "purpose": "quantify extreme distance from any human presence"
+        }
+      ],
+      "continuity_note": "Maintains spatial orientation from previous globe graphic."
+    }
+  ]
+}

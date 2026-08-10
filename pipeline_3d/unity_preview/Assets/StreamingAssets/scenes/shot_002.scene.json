@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "SHOT_002",
+  "timeline": {
+    "start": 4.5,
+    "end": 9.07,
+    "duration": 4.57
+  },
+  "visual": {
+    "concept": "Spatial expand visual illustrating a giant radius of isolation around the floating person with a ticking survival clock.",
+    "environment": "ocean_surface",
+    "subjects": [
+      {
+        "asset": "character_friend",
+        "role": "primary",
+        "purpose": "show scale of human against vast distance"
+      }
+    ]
+  },
+  "camera": {
+    "shot": "overhead",
+    "composition": "top_down",
+    "movement": "pull_back",
+    "focus": "character_friend",
+    "pace": "measured",
+    "emphasis": "scale"
+  },
+  "animation": [
+    {
+      "actor": "character_friend",
+      "action": "float",
+      "timing": "continuous",
+      "intensity": "subtle"
+    }
+  ],
+  "graphics": [
+    {
+      "type": "timer",
+      "content": "72:00:00",
+      "purpose": "indicate survival countdown",
+      "timing": "opening"
+    },
+    {
+      "type": "distance_marker",
+      "content": "2,700 km to land",
+      "purpose": "emphasize distance to nearest coast",
+      "timing": "middle"
+    }
+  ],
+  "transition": "dissolve",
+  "source": {
+    "beat_id": "BEAT_002",
+    "source_shot_ids": [
+      "SHOT_01"
+    ],
+    "narration_summary": "What will happen to the human body over 72 hours, 2,700 km away from any land?"
+  }
+}

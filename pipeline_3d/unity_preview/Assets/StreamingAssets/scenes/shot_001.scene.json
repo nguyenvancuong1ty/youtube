@@ -1,0 +1,45 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "SHOT_001",
+  "timeline": {
+    "start": 0.0,
+    "end": 4.5,
+    "duration": 4.5
+  },
+  "visual": {
+    "concept": "A solitary human floating helplessly on a vast, featureless ocean surface.",
+    "environment": "ocean_surface",
+    "subjects": [
+      {
+        "asset": "character_friend",
+        "role": "primary",
+        "purpose": "represent the human subject stranded in the scenario"
+      }
+    ]
+  },
+  "camera": {
+    "shot": "wide",
+    "composition": "centered_iconic",
+    "movement": "drift",
+    "focus": "character_friend",
+    "pace": "slow",
+    "emphasis": "vulnerability"
+  },
+  "animation": [
+    {
+      "actor": "character_friend",
+      "action": "bob",
+      "timing": "continuous",
+      "intensity": "subtle"
+    }
+  ],
+  "graphics": [],
+  "transition": "continuous",
+  "source": {
+    "beat_id": "BEAT_001",
+    "source_shot_ids": [
+      "SHOT_01"
+    ],
+    "narration_summary": "Dropping a friend into the open ocean thousands of kilometers away from land."
+  }
+}

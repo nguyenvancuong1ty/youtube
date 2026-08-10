@@ -1,0 +1,333 @@
+{
+  "shot_direction_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "SHOT_001",
+      "beat_id": "BEAT_001",
+      "covered_event_ids": [
+        "SETUP_001"
+      ],
+      "timeline": {
+        "start": 0.0,
+        "end": 3.05
+      },
+      "visual": {
+        "concept": "Playful tension between two close friends in a neutral setting.",
+        "environment": "neutral_studio",
+        "subjects": [
+          {
+            "asset": "character_you",
+            "role": "primary",
+            "purpose": "represent the narrator acting on a mischievous idea"
+          },
+          {
+            "asset": "character_friend",
+            "role": "secondary",
+            "purpose": "represent the unsuspecting best friend"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "medium",
+        "composition": "rule_of_thirds",
+        "movement": "static",
+        "focus": "character_you",
+        "pace": "measured",
+        "emphasis": "emotion"
+      },
+      "animation": [
+        {
+          "actor": "character_you",
+          "action": "interact",
+          "timing": "continuous",
+          "intensity": "subtle"
+        },
+        {
+          "actor": "character_friend",
+          "action": "idle",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_002",
+      "beat_id": "BEAT_002",
+      "covered_event_ids": [
+        "EVT_001"
+      ],
+      "timeline": {
+        "start": 3.05,
+        "end": 4.0
+      },
+      "visual": {
+        "concept": "Friend being grabbed and lifted off his feet.",
+        "environment": "neutral_studio",
+        "subjects": [
+          {
+            "asset": "character_you",
+            "role": "primary",
+            "purpose": "hoist the friend into the air"
+          },
+          {
+            "asset": "character_friend",
+            "role": "secondary",
+            "purpose": "react with surprise as lifted"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "medium",
+        "composition": "centered_iconic",
+        "movement": "push_in",
+        "focus": "character_friend",
+        "pace": "energetic",
+        "emphasis": "danger"
+      },
+      "animation": [
+        {
+          "actor": "character_you",
+          "action": "pick_up",
+          "timing": "opening",
+          "intensity": "high"
+        }
+      ],
+      "graphics": [],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_003",
+      "beat_id": "BEAT_003",
+      "covered_event_ids": [
+        "EVT_002"
+      ],
+      "timeline": {
+        "start": 4.0,
+        "end": 5.05
+      },
+      "visual": {
+        "concept": "Physical throw launched toward the open sea.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_you",
+            "role": "primary",
+            "purpose": "execute the powerful throw gesture"
+          },
+          {
+            "asset": "character_friend",
+            "role": "secondary",
+            "purpose": "airborne subject launched out across the water"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "wide",
+        "composition": "layered_depth",
+        "movement": "track",
+        "focus": "character_friend",
+        "pace": "energetic",
+        "emphasis": "scale"
+      },
+      "animation": [
+        {
+          "actor": "character_you",
+          "action": "throw",
+          "timing": "opening",
+          "intensity": "high"
+        },
+        {
+          "actor": "character_friend",
+          "action": "retreat",
+          "timing": "middle",
+          "intensity": "high"
+        }
+      ],
+      "graphics": [],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_004",
+      "beat_id": "BEAT_004",
+      "covered_event_ids": [
+        "EVT_004",
+        "FACT_001"
+      ],
+      "timeline": {
+        "start": 5.05,
+        "end": 7.261
+      },
+      "visual": {
+        "concept": "Plummeting through open air high above an endless oceanic horizon with distance text overlay.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_friend",
+            "role": "primary",
+            "purpose": "falling through the atmosphere above empty ocean"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "wide",
+        "composition": "vertical_reveal",
+        "movement": "slow_descend",
+        "focus": "character_friend",
+        "pace": "measured",
+        "emphasis": "scale"
+      },
+      "animation": [
+        {
+          "actor": "character_friend",
+          "action": "fall",
+          "timing": "continuous",
+          "intensity": "high"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "distance_marker",
+          "content": "2,700 km to land",
+          "purpose": "emphasize total distance to nearest coast",
+          "timing": "middle"
+        }
+      ],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_005",
+      "beat_id": "BEAT_005",
+      "covered_event_ids": [
+        "EVT_005"
+      ],
+      "timeline": {
+        "start": 7.261,
+        "end": 9.07
+      },
+      "visual": {
+        "concept": "Slamming onto the ocean water surface with high kinetic force.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_friend",
+            "role": "primary",
+            "purpose": "crashing into ocean water creating violent spray"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "medium",
+        "composition": "centered_iconic",
+        "movement": "static",
+        "focus": "character_friend",
+        "pace": "energetic",
+        "emphasis": "vulnerability"
+      },
+      "animation": [
+        {
+          "actor": "character_friend",
+          "action": "impact",
+          "timing": "opening",
+          "intensity": "high"
+        }
+      ],
+      "graphics": [],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_006",
+      "beat_id": "BEAT_006",
+      "covered_event_ids": [
+        "EVT_003",
+        "LOC_001"
+      ],
+      "timeline": {
+        "start": 9.07,
+        "end": 12.796
+      },
+      "visual": {
+        "concept": "Vulnerable solitary body drifting on boundless dark water.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_friend",
+            "role": "primary",
+            "purpose": "isolated floating figure at Point Nemo"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "wide",
+        "composition": "centered_iconic",
+        "movement": "pull_back",
+        "focus": "character_friend",
+        "pace": "slow",
+        "emphasis": "vulnerability"
+      },
+      "animation": [
+        {
+          "actor": "character_friend",
+          "action": "float",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "location_pin",
+          "content": "Point Nemo",
+          "purpose": "identify the geographic coordinate",
+          "timing": "middle"
+        }
+      ],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_007",
+      "beat_id": "BEAT_007",
+      "covered_event_ids": [],
+      "timeline": {
+        "start": 12.796,
+        "end": 15.939
+      },
+      "visual": {
+        "concept": "Planetary perspective of Earth centered on the vast Pacific ocean void.",
+        "environment": "space",
+        "subjects": [
+          {
+            "asset": "earth_globe",
+            "role": "primary",
+            "purpose": "show planetary scale and extreme distance from continents"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "establishing",
+        "composition": "centered_iconic",
+        "movement": "orbit",
+        "focus": "earth_globe",
+        "pace": "slow",
+        "emphasis": "scale"
+      },
+      "animation": [
+        {
+          "actor": "earth_globe",
+          "action": "rotate",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "location_pin",
+          "content": "Point Nemo",
+          "purpose": "mark the most remote spot on the globe",
+          "timing": "opening"
+        }
+      ],
+      "transition": "cut"
+    }
+  ]
+}

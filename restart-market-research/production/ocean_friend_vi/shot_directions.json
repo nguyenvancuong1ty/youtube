@@ -1,0 +1,181 @@
+{
+  "shot_direction_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "SHOT_001",
+      "beat_id": "BEAT_001",
+      "timeline": {
+        "start": 0.0,
+        "end": 5.0
+      },
+      "visual": {
+        "concept": "A tiny human figure floating on a vast, featureless ocean horizon under open sky.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_friend",
+            "role": "primary",
+            "purpose": "human scale reference highlighting absolute isolation"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "establishing",
+        "composition": "rule_of_thirds",
+        "movement": "pull_back",
+        "focus": "character_friend",
+        "pace": "slow",
+        "emphasis": "scale"
+      },
+      "animation": [
+        {
+          "actor": "character_friend",
+          "action": "float",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "distance_marker",
+          "content": "2,700 km to land",
+          "purpose": "quantify extreme distance from safety",
+          "timing": "middle"
+        }
+      ],
+      "transition": "dissolve"
+    },
+    {
+      "shot_id": "SHOT_002",
+      "beat_id": "BEAT_002",
+      "timeline": {
+        "start": 5.0,
+        "end": 9.07
+      },
+      "visual": {
+        "concept": "Close focus on the friend treading water, highlighting physical exhaustion and cold water interaction.",
+        "environment": "ocean_surface",
+        "subjects": [
+          {
+            "asset": "character_friend",
+            "role": "primary",
+            "purpose": "show early signs of fatigue and exposure"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "close_up",
+        "composition": "centered_iconic",
+        "movement": "push_in",
+        "focus": "character_friend",
+        "pace": "measured",
+        "emphasis": "vulnerability"
+      },
+      "animation": [
+        {
+          "actor": "character_friend",
+          "action": "bob",
+          "timing": "continuous",
+          "intensity": "moderate"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "timer",
+          "content": "72:00:00",
+          "purpose": "establish the survival countdown",
+          "timing": "opening"
+        }
+      ],
+      "transition": "cut"
+    },
+    {
+      "shot_id": "SHOT_003",
+      "beat_id": "BEAT_003",
+      "timeline": {
+        "start": 9.07,
+        "end": 12.796
+      },
+      "visual": {
+        "concept": "Orbital view of Earth rotating to center on the massive blue ocean hemisphere of Point Nemo.",
+        "environment": "space",
+        "subjects": [
+          {
+            "asset": "earth_globe",
+            "role": "primary",
+            "purpose": "display the dominant Pacific ocean hemisphere"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "wide",
+        "composition": "centered_iconic",
+        "movement": "orbit",
+        "focus": "earth_globe",
+        "pace": "slow",
+        "emphasis": "scale"
+      },
+      "animation": [
+        {
+          "actor": "earth_globe",
+          "action": "rotate",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "location_pin",
+          "content": "POINT NEMO",
+          "purpose": "identify the geographic target",
+          "timing": "middle"
+        }
+      ],
+      "transition": "continuous"
+    },
+    {
+      "shot_id": "SHOT_004",
+      "beat_id": "BEAT_004",
+      "timeline": {
+        "start": 12.796,
+        "end": 15.939
+      },
+      "visual": {
+        "concept": "An expanding circular buffer extending outward from Point Nemo until it touches distant island chains.",
+        "environment": "abstract_diagram",
+        "subjects": [
+          {
+            "asset": "earth_globe",
+            "role": "primary",
+            "purpose": "base for distance geometry visualization"
+          }
+        ]
+      },
+      "camera": {
+        "shot": "diagram",
+        "composition": "centered_iconic",
+        "movement": "static",
+        "focus": "earth_globe",
+        "pace": "measured",
+        "emphasis": "information"
+      },
+      "animation": [
+        {
+          "actor": "earth_globe",
+          "action": "idle",
+          "timing": "continuous",
+          "intensity": "subtle"
+        }
+      ],
+      "graphics": [
+        {
+          "type": "radial_overlay",
+          "content": "2,688 km empty zone",
+          "purpose": "illustrate total isolation boundary",
+          "timing": "opening"
+        }
+      ],
+      "transition": "cut"
+    }
+  ]
+}
