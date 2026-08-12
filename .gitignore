@@ -52,7 +52,12 @@ restart-market-research/production/*/*.png
 
 # 3D Pipeline temporary QC renders and Unity cache
 pipeline_3d/qc_*/
-pipeline_3d/assets/
+pipeline_3d/assets/processed/
+pipeline_3d/assets/rigged/
+pipeline_3d/scenes/
+pipeline_3d/renders/
+pipeline_3d/animations/**/*.fbx
+pipeline_3d/animations/**/*.glb
 **/[Ll]ibrary/
 **/[Tt]emp/
 **/[Oo]bj/

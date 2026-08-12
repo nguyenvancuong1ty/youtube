@@ -1,35 +1,27 @@
 # Project Production State: Ocean Friend VI
 
-**Directory**: `restart-market-research/production/ocean_friend_vi/`  
-**Last Updated**: 2026-08-09  
-**Current Stage**: Stage 3 Ready -> Chuẩn bị cho MVP Unity Scene DSL (3 Shot Vertical Slice)
-
----
+**Directory**: `restart-market-research/production/ocean_friend_vi/`
+**Last Updated**: 2026-08-12
+**Current Stage**: Stage 3 ready. The timeline is available in this checkout; the approved master MP3 must be transferred to the render machine before final assembly. The project is the input for the Blender Phase 1 three-shot vertical slice.
 
 ## 1. Master Candidate Selection
 
-| Asset Type | Selected File | Metrics / Settings | SHA-256 Checksum | Status |
+| Asset type | Selected file | Metrics / settings | SHA-256 checksum | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Master Script** | `narration_vi_v2_cot.txt` | 948 words (100% synchronized "thằng cốt") | `88e7b99c824c...` | `MASTER` |
-| **Master Voice** | `narration_vi_v2_cot_narration.mp3` | 224.112s, Mono 48kHz, 192k MP3 | `f09dffd0fe8e809089078f589b25340dd1a0f973077d32a4316d8e039aa00b05` | `MASTER` |
-| **Master Mix (BGM)** | `narration_vi_v2_cot_with_music_15pct.mp3` | Voice 100% + BGM 15% (`music.mp4`), 224.136s | `2ef86d428b67204a0e32b7fc279a5ba35748c2ee71b472505a0caf5b0c903605` | `MASTER` |
+| Master script | `narration_vi_v2_cot.txt` | 948 words | `88e7b99c824c...` | `MASTER` |
+| Master voice | `narration_vi_v2_cot_narration.mp3` | 224.112 s, mono, 48 kHz, 192k MP3 | `f09dffd0fe8e809089078f589b25340dd1a0f973077d32a4316d8e039aa00b05` | `MASTER` |
+| Master mix | `narration_vi_v2_cot_with_music_15pct.mp3` | Voice 100% plus BGM 15%; 224.136 s | `2ef86d428b67204a0e32b7fc279a5ba35748c2ee71b472505a0caf5b0c903605` | `MASTER` |
 
----
+## 2. Stage 3: Timeline and Subtitle Assets
 
-## 2. Stage 3: Timeline & Subtitle Assets
+- Timeline: `timeline_transcript_vi.json`, 224.11 seconds and 54 sentence boundaries.
+- Word alignment: `timeline_transcript_vi_words.json` and `whisper_vi_words.json`.
+- Caption export and burn-in are deferred until the final assembly phase; no SRT is present in this checkout.
 
-* **Timeline Transcription JSON**: `timeline_transcript_vi.json`
-  * Total duration: `224.11` seconds
-  * Discrete sentences: `54` sentences
-  * Exact audio start/end boundaries measured.
-* **Standard Subtitle SRT**: `captions_vi.srt`
-  * Standard UTF-8 subtitles with millisecond timecodes.
+## 3. Next Action: Blender Phase 1 Vertical Slice
 
----
+- Create a hand-authored `timeline.json` for three opening shots, retaining the current timing boundaries: 0.0-3.8 s, 3.8-8.1 s, and 8.1-12.3 s.
+- Use placeholder assets and procedural Blender environments to validate scene construction, camera presets, EEVEE render, and per-shot MP4 output.
+- Copy the locked master mix to this project directory on the render machine, then assemble the three approved clips via FFmpeg.
 
-## 3. Next Action: Unity 3D Scene DSL MVP (3 Shots)
-
-* **Shot 01 (0.0s – 3.8s)**: Khởi đầu trôi dạt tại Point Nemo -> Tạo `shot_01.scene.json`
-* **Shot 02 (3.8s – 8.1s)**: Bối cảnh bản đồ / Tọa độ cô lập -> Tạo `shot_02.scene.json`
-* **Shot 03 (8.1s – 12.3s)**: Tỷ lệ không gian trạm ISS -> Tạo `shot_03.scene.json`
-* Render qua Unity C# Renderer -> Xuất 3 clip MP4 -> Ghép qua FFmpeg với audio & subtitle.
+No Unity renderer, BullMQ queue, or MCP call is part of the production run. MCP may be used only while developing or inspecting Blender scenes.

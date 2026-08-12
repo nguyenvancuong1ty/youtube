@@ -1,0 +1,8 @@
+{
+  "id": "placeholder_lifebuoy_01",
+  "type": "prop",
+  "status": "READY",
+  "mesh": "raw/WaterBottle.glb",
+  "scale": 0.75,
+  "physics": {"enabled": false}
+}

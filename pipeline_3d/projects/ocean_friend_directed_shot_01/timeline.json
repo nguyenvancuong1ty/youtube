@@ -1,0 +1,75 @@
+﻿{
+  "project": "ocean_friend_directed_shot_01",
+  "fps": 30,
+  "resolution": [576, 1024],
+  "shots": [
+    {
+      "id": "shot_01_01",
+      "start": 0.0,
+      "end": 3.02,
+      "environment": "OPEN_OCEAN",
+      "camera": {
+        "preset": "ESTABLISHING_WIDE",
+        "movement": "STATIC"
+      },
+      "subjects": [
+        {
+          "id": "human_01",
+          "asset_id": "placeholder_human_01",
+          "role": "character",
+          "action": "IDLE"
+        }
+      ],
+      "effects": [],
+      "narration": "Nếu một ngày đẹp trời, bạn quyết định thắt chặt tình anh em bằng cách bốc thằng cốt của mình ném thẳng ra giữa đại dương cách đất liền 2.700 km, điều gì sẽ xảy ra với cơ thể nó trong 72 giờ tới?"
+    },
+    {
+      "id": "shot_01_02",
+      "start": 3.02,
+      "end": 6.04,
+      "environment": "OPEN_OCEAN",
+      "camera": {
+        "preset": "MEDIUM",
+        "movement": "DOLLY_IN",
+        "target": "human_01"
+      },
+      "subjects": [
+        {
+          "id": "human_01",
+          "asset_id": "placeholder_human_01",
+          "role": "character",
+          "action": "THROW"
+        },
+        {
+          "id": "lifebuoy_01",
+          "asset_id": "placeholder_lifebuoy_01",
+          "role": "prop",
+          "action": "FALL"
+        }
+      ],
+      "effects": ["WATER_SPLASH"],
+      "narration": "Nếu một ngày đẹp trời, bạn quyết định thắt chặt tình anh em bằng cách bốc thằng cốt của mình ném thẳng ra giữa đại dương cách đất liền 2.700 km, điều gì sẽ xảy ra với cơ thể nó trong 72 giờ tới?"
+    },
+    {
+      "id": "shot_01_03",
+      "start": 6.04,
+      "end": 9.07,
+      "environment": "OPEN_OCEAN",
+      "camera": {
+        "preset": "CLOSEUP",
+        "movement": "ORBIT",
+        "target": "lifebuoy_01"
+      },
+      "subjects": [
+        {
+          "id": "lifebuoy_01",
+          "asset_id": "placeholder_lifebuoy_01",
+          "role": "prop",
+          "action": "IDLE"
+        }
+      ],
+      "effects": ["BUBBLES"],
+      "narration": "Nếu một ngày đẹp trời, bạn quyết định thắt chặt tình anh em bằng cách bốc thằng cốt của mình ném thẳng ra giữa đại dương cách đất liền 2.700 km, điều gì sẽ xảy ra với cơ thể nó trong 72 giờ tới?"
+    }
+  ]
+}

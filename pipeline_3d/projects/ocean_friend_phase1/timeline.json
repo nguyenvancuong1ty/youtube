@@ -1,0 +1,47 @@
+{
+  "project": "ocean_friend_phase1",
+  "fps": 30,
+  "resolution": [576, 1024],
+  "audio": "../restart-market-research/production/ocean_friend_vi/narration_vi_v2_cot_with_music_15pct.mp3",
+  "shots": [
+    {
+      "id": "shot_001",
+      "start": 0.0,
+      "end": 3.8,
+      "environment": "OPEN_OCEAN",
+      "camera": {"preset": "ESTABLISHING_WIDE", "movement": "DOLLY_IN"},
+      "subjects": [
+        {"id": "survivor", "asset_id": "placeholder_human_01", "role": "character", "action": "IDLE"},
+        {"id": "lifebuoy", "asset_id": "placeholder_lifebuoy_01", "role": "prop", "action": "IDLE"}
+      ],
+      "effects": ["FOG"],
+      "narration": "Nếu một ngày đẹp trời, bạn quyết định ném bạn mình ra giữa đại dương cách đất liền 2.700 km..."
+    },
+    {
+      "id": "shot_002",
+      "start": 3.8,
+      "end": 8.1,
+      "environment": "OPEN_OCEAN",
+      "camera": {"preset": "TOP_DOWN", "movement": "STATIC"},
+      "subjects": [
+        {"id": "survivor", "asset_id": "placeholder_human_01", "role": "character", "action": "LOOK"},
+        {"id": "lifebuoy", "asset_id": "placeholder_lifebuoy_01", "role": "prop", "action": "IDLE"}
+      ],
+      "effects": [],
+      "narration": "Chào mừng bạn và nó đến với Point Nemo, cực bất khả tiếp cận của đại dương."
+    },
+    {
+      "id": "shot_003",
+      "start": 8.1,
+      "end": 12.3,
+      "environment": "OPEN_OCEAN",
+      "camera": {"preset": "HIGH_ANGLE", "movement": "ORBIT"},
+      "subjects": [
+        {"id": "survivor", "asset_id": "placeholder_human_01", "role": "character", "action": "LOOK"},
+        {"id": "lifebuoy", "asset_id": "placeholder_lifebuoy_01", "role": "prop", "action": "IDLE"}
+      ],
+      "effects": ["FOG"],
+      "narration": "Đây là điểm nằm xa mọi vùng đất có người ở nhất trên Trái Đất."
+    }
+  ]
+}

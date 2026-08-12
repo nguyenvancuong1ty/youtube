@@ -1,37 +1,41 @@
-# Workspace Production State & Project Registry
+# Workspace Production State and Project Registry
 
-Last updated: 2026-08-09
+Last updated: 2026-08-12
 
-This file is the root index of all production projects in the workspace, operating under the **Engine-Agnostic 3D Rendering Architecture (Scene DSL + Unity/Blender)**.
+The workspace is transitioning to the Blender-centric production architecture defined in `pipeline_3d/newpl.txt`. Audio generation and alignment remain separate, completed inputs to video production.
 
----
+## Active Projects
 
-## 🎯 Active Projects Index
-
-| Project Name | Production Directory | Current Stage | Master Audio Status | Next Action |
+| Project | Production directory | Current stage | Master audio status | Next action |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ocean friend VI** | `restart-market-research/production/ocean_friend_vi/` | **Stage 3 Ready** (Timeline & Audio locked) | `narration_vi_v2_cot_with_music_15pct.mp3` (MASTER) | Chuyển sang tạo 3 Scene DSL JSON cho MVP Unity Vertical Slice |
-| **Volcano friend VI** | `restart-market-research/production/volcano_friend_vi/` | **Stage 3 Ready** (Timeline & Audio locked) | `narration_vi_v1_cot_with_music_15pct.mp3` (MASTER) | Hàng chờ sau khi hoàn tất MVP Ocean Friend |
-| **Prehistoric friend VI** | `restart-market-research/production/prehistoric_friend_vi/` | Stage 2 TTS Candidates | `v3_cot_narration.mp3` (Review QC) | Duyệt Master Audio & BGM |
-| **Bessemer long VI** | `restart-market-research/production/bessemer_long_vi/` | Stage 2 TTS Candidates | `v3_friend.mp3` (Review QC) | Duyệt Master Audio & BGM |
-| **Quetzalcoatlus VI** | `restart-market-research/production/quetzalcoatlus_vi/` | Stage 2 TTS Candidates | `controversy_v2_narration.mp3` (Review QC) | Duyệt Master Audio & BGM |
+| Ocean friend VI | `restart-market-research/production/ocean_friend_vi/` | Stage 3 ready: timeline and audio locked | `narration_vi_v2_cot_with_music_15pct.mp3` | Create a three-shot `timeline.json` for the Blender Phase 1 vertical slice |
+| Volcano friend VI | `restart-market-research/production/volcano_friend_vi/` | Stage 3 ready: timeline and audio locked | `narration_vi_v1_cot_with_music_15pct.mp3` | Queue after Ocean Friend Phase 1 succeeds |
+| Prehistoric friend VI | `restart-market-research/production/prehistoric_friend_vi/` | Stage 2: TTS candidates | Review QC | Approve the master audio and BGM |
+| Bessemer long VI | `restart-market-research/production/bessemer_long_vi/` | Stage 2: TTS candidates | Review QC | Approve the master audio and BGM |
+| Quetzalcoatlus VI | `restart-market-research/production/quetzalcoatlus_vi/` | Stage 2: TTS candidates | Review QC | Approve the master audio and BGM |
 
----
-
-## 🚀 Immediate Target: Unity MVP Vertical Slice
+## Immediate Target: Blender Phase 1 Vertical Slice
 
 ```text
-1 Master MP3 (Ocean Friend VI)
-     ↓
-Timeline (Stage 3)
-     ↓
-3 Scene DSL JSON (Shots 01, 02, 03)
-     ↓
-Unity C# Renderer (Realtime GPU RTX 5060 Ti)
-     ↓
-3 Shot MP4
-     ↓
-FFmpeg Stitcher (Audio + Subtitles + Transitions)
-     ↓
-30–60s Proof-of-Concept Video
+Ocean Friend master MP3
+  |
+  v
+Locked timeline and subtitles
+  |
+  v
+Three-shot timeline.json
+  |
+  v
+Blender CLI scene build and EEVEE render
+  |
+  v
+Three shot MP4 files
+  |
+  v
+FFmpeg assembly with audio and subtitles
+  |
+  v
+30-60 second proof-of-concept video
 ```
+
+The old Unity renderer, semantic Scene DSL, BullMQ queue, and prototype assets were removed from `pipeline_3d` on 2026-08-12. MCP remains a development/debugging aid only and is not part of production execution.

@@ -1,0 +1,1056 @@
+**Hunyuan3D chỉ là Asset Generator**, còn SkinTokens/TokenRig là bước rigging; không nên biến chúng thành các "agent" độc lập chạy LLM.
+
+Hunyuan3D-2 hiện có pipeline shape + PBR texture và API kiểu Diffusers, phù hợp để nhúng vào worker. ([GitHub][1]) SkinTokens/TokenRig nhận mesh và sinh **skeleton hierarchy + skin weights** trong một pipeline thống nhất; repo hiện tại cũng có `bpy_server.py` để tích hợp Blender. ([GitHub][2])
+
+# 1. Kiến trúc production
+
+Tôi đề xuất project như này:
+
+```text
+cinematic-engine/
+│
+├── apps/
+│   ├── orchestrator/
+│   │   └── main.py
+│   │
+│   ├── director/
+│   │   └── director.py
+│   │
+│   └── critic/
+│       └── critic.py
+│
+├── workers/
+│   ├── asset/
+│   │   ├── worker.py
+│   │   ├── hunyuan.py
+│   │   ├── cleanup.py
+│   │   └── validator.py
+│   │
+│   ├── rig/
+│   │   ├── worker.py
+│   │   ├── skintokens.py
+│   │   └── validator.py
+│   │
+│   ├── animation/
+│   │   ├── worker.py
+│   │   ├── retarget.py
+│   │   └── library.py
+│   │
+│   └── blender/
+│       ├── worker.py
+│       ├── scene_builder.py
+│       ├── camera.py
+│       ├── lighting.py
+│       ├── effects.py
+│       └── renderer.py
+│
+├── engine/
+│   ├── schemas/
+│   │   ├── timeline.py
+│   │   ├── asset.py
+│   │   └── shot.py
+│   │
+│   └── shot_grammar/
+│       ├── cameras.py
+│       ├── actions.py
+│       └── effects.py
+│
+├── assets/
+│   ├── raw/
+│   ├── processed/
+│   ├── rigged/
+│   └── manifests/
+│
+├── animations/
+│   ├── locomotion/
+│   ├── combat/
+│   ├── interaction/
+│   └── generic/
+│
+├── scenes/
+├── renders/
+├── projects/
+└── docker/
+```
+
+---
+
+# 2. Chia thành 2 tầng
+
+Đây là điểm tôi muốn giữ rất rõ:
+
+### Tầng AI
+
+```text
+Director LLM
+      │
+      ▼
+timeline.json
+      │
+      ▼
+Critic LLM
+```
+
+### Tầng deterministic
+
+```text
+Asset Worker
+Rig Worker
+Animation Worker
+Blender Worker
+FFmpeg
+```
+
+Không để LLM quyết định từng thao tác Blender.
+
+---
+
+# 3. Director LLM
+
+Input thực tế của bạn:
+
+```text
+narration
++
+word timestamps
+```
+
+Ví dụ:
+
+```json
+{
+  "words": [
+    {
+      "word": "If",
+      "start": 0.00,
+      "end": 0.15
+    }
+  ]
+}
+```
+
+Director biến thành:
+
+```json
+{
+  "project": "point_nemo",
+  "fps": 30,
+  "resolution": [576, 1024],
+  "shots": [
+    {
+      "id": "shot_001",
+      "start": 0,
+      "end": 3.4,
+      "type": "ESTABLISHING",
+      "environment": "open_ocean",
+      "camera": {
+        "preset": "LOW_WIDE"
+      }
+    }
+  ]
+}
+```
+
+### Không cho LLM output Blender Python.
+
+Nó chỉ được phép output **schema**.
+
+---
+
+# 4. Shot Grammar
+
+Đây là thứ cực kỳ quan trọng để video không bị "AI random".
+
+Ví dụ camera library:
+
+```text
+ESTABLISHING_WIDE
+MEDIUM
+CLOSEUP
+EXTREME_CLOSEUP
+LOW_ANGLE
+HIGH_ANGLE
+TOP_DOWN
+FIRST_PERSON
+OVER_SHOULDER
+TRACKING
+DOLLY_IN
+DOLLY_OUT
+ORBIT
+OBJECT_FOLLOW
+```
+
+Animation:
+
+```text
+IDLE
+WALK
+RUN
+FALL
+JUMP
+THROW
+PICKUP
+LOOK
+POINT
+CRAWL
+SWIM
+DIE
+```
+
+FX:
+
+```text
+DUST
+SMOKE
+WATER_SPLASH
+BLOOD
+EXPLOSION
+DEBRIS
+FOG
+```
+
+LLM chỉ chọn:
+
+```json
+{
+  "camera": "LOW_ANGLE",
+  "action": "THROW",
+  "fx": ["DUST"]
+}
+```
+
+Renderer biết cách thực hiện.
+
+---
+
+# 5. Asset pipeline
+
+Đây là pipeline Hunyuan3D:
+
+```text
+asset request
+      │
+      ▼
+Asset Registry
+      │
+      ├── EXISTS ───────→ load
+      │
+      └── MISSING
+            │
+            ▼
+       Hunyuan3D
+            │
+            ▼
+       mesh.glb
+            │
+            ▼
+       cleanup
+            │
+            ▼
+       validation
+            │
+            ▼
+      asset library
+```
+
+Hunyuan3D-2 hỗ trợ shape generation và PBR texture synthesis, nên nên tách hai bước này trong worker thay vì coi model là một black box duy nhất. ([GitHub][1])
+
+---
+
+# 6. Asset Registry
+
+Không được dựa vào filename.
+
+Tạo manifest:
+
+```json
+{
+  "id": "character_male_01",
+  "type": "character",
+  "mesh": "rigged/male_01.glb",
+  "rig": "humanoid_v1",
+  "compatible_animations": [
+    "walk",
+    "run",
+    "fall",
+    "throw"
+  ],
+  "bounds": {
+    "height": 1.78
+  }
+}
+```
+
+Props:
+
+```json
+{
+  "id": "grenade_military_01",
+  "type": "prop",
+  "mesh": "processed/grenade_01.glb",
+  "scale": 0.083,
+  "physics": {
+    "enabled": true,
+    "mass": 0.4
+  }
+}
+```
+
+---
+
+# 7. Mesh Cleanup
+
+Hunyuan3D output không được đưa thẳng vào animation.
+
+Worker xử lý:
+
+```text
+GLB
+ ↓
+remove loose geometry
+ ↓
+merge materials
+ ↓
+normalize scale
+ ↓
+center origin
+ ↓
+apply transforms
+ ↓
+fix normals
+ ↓
+decimate nếu cần
+ ↓
+validate
+```
+
+Đối với character:
+
+```text
+height normalization
+pose normalization
+symmetry check
+body-part detection
+```
+
+---
+
+# 8. SkinTokens
+
+Sau cleanup:
+
+```text
+character.glb
+       │
+       ▼
+    TokenRig
+       │
+       ├── skeleton
+       │
+       └── skin weights
+       │
+       ▼
+rigged_character.glb
+```
+
+SkinTokens/TokenRig được thiết kế chính xác cho bước này: input là mesh và output là skeleton hierarchy cùng dense skinning weights. ([GitHub][2])
+
+### Sau đó phải validation
+
+Không được:
+
+```text
+SkinTokens
+ ↓
+OK
+```
+
+một cách mù quáng.
+
+Phải kiểm tra:
+
+```text
+bone count
+bone hierarchy
+root bone
+vertex weights
+weight sum
+influence count
+bone containment
+```
+
+và đặc biệt:
+
+```text
+test pose
+   ↓
+elbow
+knee
+shoulder
+hip
+wrist
+   ↓
+render deformation preview
+```
+
+Nếu fail → asset bị đánh dấu:
+
+```text
+RIG_FAILED
+```
+
+chứ không đưa vào production.
+
+---
+
+# 9. Animation Library
+
+Đây mới là thứ giúp pipeline chạy nhanh.
+
+Bạn cần một thư viện animation chuẩn hóa:
+
+```text
+animations/
+│
+├── humanoid/
+│   ├── idle.fbx
+│   ├── walk.fbx
+│   ├── run.fbx
+│   ├── sprint.fbx
+│   ├── fall.fbx
+│   ├── jump.fbx
+│   ├── throw.fbx
+│   ├── pickup.fbx
+│   └── death.fbx
+│
+└── creature/
+    ├── walk.fbx
+    ├── run.fbx
+    └── attack.fbx
+```
+
+Không tạo animation mới bằng AI cho mỗi video.
+
+---
+
+# 10. Animation Worker
+
+Director:
+
+```json
+{
+  "character": "male_01",
+  "action": "run",
+  "duration": 4.2,
+  "speed": 1.2
+}
+```
+
+Worker:
+
+```text
+find animation
+       ↓
+retarget
+       ↓
+scale speed
+       ↓
+loop
+       ↓
+blend in
+       ↓
+blend out
+       ↓
+bake
+```
+
+Ví dụ:
+
+```text
+RUN 0–4.2s
+
+animation:
+0–1.0 run
+1–2.0 run
+2–3.0 run
+3–4.0 run
+4–4.2 blend
+```
+
+---
+
+# 11. Blender Scene Worker
+
+Đây là phần tôi sẽ đầu tư nhiều nhất.
+
+Input:
+
+```text
+timeline.json
++
+asset manifest
++
+animation manifest
+```
+
+Output:
+
+```text
+scene_001.blend
+```
+
+Nó có các module:
+
+```text
+SceneBuilder
+├── EnvironmentBuilder
+├── CharacterBuilder
+├── PropBuilder
+├── AnimationBuilder
+├── CameraBuilder
+├── LightingBuilder
+├── FXBuilder
+└── RenderBuilder
+```
+
+---
+
+# 12. Camera phải procedural
+
+Ví dụ:
+
+```json
+{
+  "camera": {
+    "preset": "TRACKING",
+    "target": "male_01",
+    "distance": 4.0,
+    "height": 1.5,
+    "lens": 50,
+    "movement": {
+      "type": "FOLLOW",
+      "strength": 0.8
+    }
+  }
+}
+```
+
+Python renderer biến thành camera Blender.
+
+Không cần LLM gọi:
+
+```text
+move camera
+rotate camera
+move camera
+...
+```
+
+---
+
+# 13. Environment cũng procedural
+
+Thay vì Hunyuan3D tạo một environment khổng lồ:
+
+```text
+Ocean
+ ├── ocean plane
+ ├── sky
+ ├── fog
+ ├── rocks
+ └── particles
+```
+
+Hoặc:
+
+```text
+Desert
+ ├── terrain
+ ├── rocks
+ ├── sand
+ ├── sky
+ └── dust
+```
+
+Đây là lý do video kiểu mẫu có thể render nhanh.
+
+**Không cần model hóa mọi thứ bằng AI.**
+
+---
+
+# 14. Effects
+
+Dùng Blender native/procedural:
+
+```text
+water
+→ Ocean / Geometry Nodes
+
+dust
+→ particle system
+
+smoke
+→ volume
+
+debris
+→ rigid body
+
+blood
+→ particles / mesh decals
+
+fog
+→ volume
+```
+
+Asset AI chỉ dùng khi cần một object cụ thể.
+
+---
+
+# 15. Render
+
+Production chạy headless:
+
+```text
+timeline.json
+      ↓
+scene_builder.py
+      ↓
+scene.blend
+      ↓
+Blender background
+      ↓
+frames
+      ↓
+FFmpeg
+```
+
+Ví dụ:
+
+```bash
+blender -b \
+  --python renderer.py \
+  -- \
+  --timeline projects/001/timeline.json \
+  --output renders/001/
+```
+
+Không cần MCP.
+
+---
+
+# 16. MCP chỉ dùng cho development
+
+Bạn vẫn có thể giữ Blender MCP.
+
+Nhưng vai trò:
+
+```text
+Developer
+   ↓
+Codex
+   ↓
+MCP
+   ↓
+Blender
+```
+
+để:
+
+* inspect scene
+* debug
+* thử camera
+* thử material
+* kiểm tra animation
+* phát triển renderer
+
+Production:
+
+```text
+Worker
+ ↓
+Blender CLI
+```
+
+---
+
+# 17. QA
+
+Sau render:
+
+```text
+shot_001.mp4
+shot_002.mp4
+...
+```
+
+QA pipeline lấy:
+
+```text
+video
++
+timeline.json
+```
+
+LLM vision kiểm tra:
+
+```text
+1. subject correctness
+2. camera correctness
+3. character correctness
+4. action correctness
+5. continuity
+6. visual artifacts
+```
+
+Output:
+
+```json
+{
+  "status": "FAIL",
+  "issues": [
+    {
+      "shot": "shot_007",
+      "type": "character_deformation",
+      "severity": "high"
+    }
+  ]
+}
+```
+
+---
+
+# 18. Quan trọng: QA không sửa Blender trực tiếp
+
+QA chỉ tạo:
+
+```json
+{
+  "patches": [
+    {
+      "shot": "shot_007",
+      "operation": "replace_animation",
+      "value": "run_v2"
+    }
+  ]
+}
+```
+
+Sau đó:
+
+```text
+Patch
+ ↓
+timeline.json
+ ↓
+Scene Worker
+ ↓
+Blender
+ ↓
+render lại
+```
+
+Như vậy hệ thống vẫn deterministic.
+
+---
+
+# 19. Orchestrator
+
+Bạn đã dùng BullMQ trước đây, nên **BullMQ rất hợp cho phần này**.
+
+```text
+cinematic_queue
+│
+├── director
+├── asset
+├── rig
+├── animation
+├── scene
+├── render
+├── qa
+└── encode
+```
+
+Job dependency:
+
+```text
+director
+   ↓
+asset_resolve
+   ↓
+rig
+   ↓
+animation
+   ↓
+scene
+   ↓
+render
+   ↓
+qa
+   ↓
+encode
+```
+
+Nhưng asset/rig có thể chạy song song:
+
+```text
+                Director
+                   │
+          ┌────────┴────────┐
+          ▼                 ▼
+       Assets           Animations
+          │                 │
+          └────────┬────────┘
+                   ▼
+                 Scene
+                   │
+                 Render
+                   │
+                  QA
+```
+
+---
+
+# 20. Một video 60–70 giây thực tế sẽ chạy thế nào?
+
+Ví dụ Director tạo:
+
+```text
+18 shots
+```
+
+Asset resolver phát hiện:
+
+```text
+12 assets đã có
+3 asset mới
+```
+
+Thì:
+
+```text
+Director
+    ↓
+18 shot specs
+
+Asset Worker
+    ├── 12 × cache hit
+    └── 3 × Hunyuan3D
+
+Rig Worker
+    └── chỉ rig 3 asset mới
+
+Animation Worker
+    └── reuse library
+
+Scene Worker
+    └── 18 scenes
+
+Render Worker
+    └── 18 shots
+
+QA
+    └── kiểm tra 18 shots
+
+FFmpeg
+    └── final.mp4
+```
+
+Đây chính là lý do **asset library càng lớn thì production càng nhanh**.
+
+---
+
+# 21. Cấu hình máy của bạn
+
+Với **RTX 5060 Ti 16GB + 32GB RAM**, tôi sẽ không chạy tất cả model cùng lúc.
+
+GPU scheduling:
+
+```text
+GPU
+ │
+ ├── Hunyuan3D
+ │
+ ├── SkinTokens
+ │
+ └── Blender
+```
+
+**chỉ một workload nặng chiếm GPU tại một thời điểm**.
+
+Ví dụ:
+
+```text
+Hunyuan3D
+    ↓
+unload
+    ↓
+SkinTokens
+    ↓
+unload
+    ↓
+Blender
+    ↓
+render
+```
+
+Điều này tránh VRAM thrashing.
+
+Hunyuan3D-2 chính thức mô tả pipeline shape + PBR và repo của họ cung cấp inference code để tích hợp; SkinTokens cũng cung cấp code/repo để chạy TokenRig. ([GitHub][1])
+
+---
+
+# 22. Thứ tự triển khai tôi khuyên
+
+**Đừng làm toàn bộ cùng lúc.**
+
+### Phase 1 — Blender renderer
+
+Làm trước:
+
+```text
+timeline.json
+      ↓
+Blender
+      ↓
+MP4
+```
+
+với asset giả.
+
+Mục tiêu:
+
+> JSON → video.
+
+---
+
+### Phase 2 — Animation
+
+Thêm:
+
+```text
+character
++
+animation library
+```
+
+Mục tiêu:
+
+> JSON → character animation → video.
+
+---
+
+### Phase 3 — SkinTokens
+
+Thêm:
+
+```text
+Hunyuan mesh
+ ↓
+SkinTokens
+ ↓
+rig
+ ↓
+animation
+```
+
+Mục tiêu:
+
+> mesh mới → animation-ready.
+
+---
+
+### Phase 4 — Hunyuan3D
+
+Thêm:
+
+```text
+missing asset
+ ↓
+Hunyuan3D
+ ↓
+cleanup
+ ↓
+registry
+```
+
+Mục tiêu:
+
+> JSON yêu cầu asset chưa tồn tại → tự sinh asset.
+
+---
+
+### Phase 5 — Director LLM
+
+Cuối cùng:
+
+```text
+narration
+ ↓
+Director
+ ↓
+timeline.json
+ ↓
+everything else
+```
+
+---
+
+### Phase 6 — QA
+
+```text
+render
+ ↓
+Vision LLM
+ ↓
+PASS / PATCH
+ ↓
+rerender
+```
+
+---
+
+# 23. Đích cuối cùng
+
+Sau khi hoàn thiện, command duy nhất có thể là:
+
+```bash
+cinematic generate \
+  --project point-nemo \
+  --audio narration.mp3
+```
+
+Và hệ thống tự chạy:
+
+```text
+audio
+ ↓
+timestamps
+ ↓
+Director LLM
+ ↓
+timeline.json
+ ↓
+Asset Resolver
+ ↓
+Hunyuan3D nếu thiếu
+ ↓
+SkinTokens nếu character mới
+ ↓
+Animation
+ ↓
+Blender Scene
+ ↓
+EEVEE Render
+ ↓
+QA
+ ↓
+Fix nếu cần
+ ↓
+FFmpeg
+ ↓
+final.mp4
+```
+
+**Không AccuRIG. Không LLM điều khiển Blender từng bước. Không MCP trong production.**
+
+Đây là kiến trúc tôi sẽ chọn nếu mục tiêu cuối cùng của bạn là biến nó thành một **3D video factory** chứ không chỉ là một script demo.
