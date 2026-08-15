@@ -1,1 +1,0 @@
-"""Animation worker adapter."""

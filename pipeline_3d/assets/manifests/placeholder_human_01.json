@@ -1,9 +1,0 @@
-{
-  "id": "placeholder_human_01",
-  "type": "character",
-  "status": "READY",
-  "mesh": "raw/CesiumMan.glb",
-  "rig": "sample_rig",
-  "compatible_animations": ["IDLE", "LOOK", "FALL", "THROW"],
-  "bounds": {"height": 1.78}
-}

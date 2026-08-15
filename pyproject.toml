@@ -1,0 +1,10 @@
+[project]
+name = "youtube-pipeline"
+version = "1.0.0"
+description = "Pipeline tự động: Sinh kịch bản + Tạo giọng nói cho YouTube"
+requires-python = ">=3.10"
+
+dependencies = [
+    "edge-tts",
+    "python-dotenv",
+]

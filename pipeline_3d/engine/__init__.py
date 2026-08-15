@@ -1,1 +1,0 @@
-"""Core cinematic-engine contracts."""
